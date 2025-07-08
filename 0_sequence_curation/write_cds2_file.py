@@ -23,3 +23,11 @@ for f in files:
 			out.close()
 
 
+gb_recs=SeqIO.read(input_dir+'/'+f,'genbank')
+for feature in gb_recs.features:
+	if feature.type=='CDS':
+		try:
+			output_handle=open(feature.qualifiers['gene'][0]+'.fas','a')
+			d=output_handle.write(">%s\n%s\n" % ('Melasma_physalodes',feature.extract(gb_recs).seq))
+			output_handle.close()
+		except (KeyError, AttributeError, ValueError):pass
