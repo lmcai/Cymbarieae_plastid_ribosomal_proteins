@@ -1,0 +1,8 @@
+# RNA editing prediction with PREPACT
+
+We used PREPACT to predict C to U RNA editing in the plastid genome. The prediction was filtered to include only positive hits in >60% of the reference species. This criteria is lower than the 70% default, but will more aggressively mask potencial editing sites and thus generate more conservative dN/dS estimations.
+
+Usage:
+```
+python prepact_output_process.py PREPACT3_Triaenophora_shennongjiaensis.html Triaenophora_shennongjiaensis
+```
