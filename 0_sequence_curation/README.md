@@ -2,6 +2,8 @@
 
 ## Plastid
 
+Pleastid genome sequence and annotations were retreived from public dabases. See table S1 for details.
+
 ## Transcriptome assembly
 
 For some species, RNA seq reads were downloaded from NCBI SRA and assembled using the following pipeline:
