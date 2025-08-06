@@ -22,12 +22,14 @@ TransDecoder.Predict -t transcripts.fasta
 
 1. First, apply BLASTX to retrieve candidate homolog and perform a quick alignment and phylogeny for each gene:
 ```
+#example for PSRP-1
 makeblastdb -in all.pep.cdhit99.fas -dbtype prot -out prot_db
 blastx -query PSRP-1.ref.fas -db prot_db -out PSRP-1.blast.out -outfmt 6 -evalue 1e-20 -num_threads 1
 python extract_blast_hits.py PSRP-1.blast.out
-cat PSRP-1.ref.fas PSRP-1.oro.fas >PSRP-1.combined.fas
-mafft PSRP-1.combined.fas >PSRP-1.aln1.fas
-iqtree3 -s PSRP-1.aln1.fas -B 1000
+cat PSRP-1.ref.fas PSRP-1.oro.fas >PSRP-1.pep.combined.fas
+mafft PSRP-1.pep.combined.fas >PSRP-1.aln1.fas
+pal2nal PSRP-1.aln1.fas PSRP-1.cds.combined.fas >PSRP-1.cds.aln1.fas
+iqtree3 -s PSRP-1.cds.aln1.fas -B 1000
 ```
 
 2. Remove N-terminal pep sequence in plastid-targeted genes. 
@@ -36,4 +38,4 @@ N-terminal targeting peptides were identified using the webserver of TargetP-2.0
 
 To remove these peptides from alignments, apply the python script `n-terminal_pp_removal.py`. This will result in *.trimmed.fas for downstream analyses.
 
-3. Generating final clean codon alignments for molecular evolutionary analyses. These sequence do not contain N-terminal pep seq (see above), using the phylogeny from the first step, non-homologous/fragmented sequences were removed manually.
+3. Generating final clean codon alignments for molecular evolutionary analyses. These sequences do not contain N-terminal pep seq (see above). Then, using the phylogeny from the first step, non-homologous/fragmented sequences were removed manually.
