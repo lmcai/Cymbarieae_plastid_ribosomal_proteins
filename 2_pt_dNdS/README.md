@@ -1,4 +1,4 @@
-# Molecular evolution in plastid protein coding genes
+# Molecular evolution in plastid protein-coding genes
 
 ## Pairwise dN/dS
 
