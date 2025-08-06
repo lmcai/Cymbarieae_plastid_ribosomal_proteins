@@ -4,7 +4,8 @@ We used [PREPACT](http://www.prepact.de/prepact-main.php) to predict C to U RNA 
 
 To do this, use the PREPACT web server to complete the protection. Download the resulting website as html file, and then use the following script to generate a summary csv from the html file. All PREPACT output html files are in `PREPACT_output.zip`
 
-Usage:
+Usage for each species:
 ```
 python prepact_output_process.py PREPACT3_Triaenophora_shennongjiaensis.html Triaenophora_shennongjiaensis
 ```
+This will generate a csv file for each species, containing the location of editing site. This csv file can be processed by 'post_PREPACT_masking.py' to mask the raw plastid genome for downstream analysis.
