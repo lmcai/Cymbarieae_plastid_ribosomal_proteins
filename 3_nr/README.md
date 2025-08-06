@@ -6,14 +6,14 @@ We collected transcriptomes and genomes from public databases and retrieved thre
 
 1. First, apply BLASTX to retrieve candidate homolog and perform a quick alignment and phylogeny for each gene:
 ```
-#example for PSRP-1
-makeblastdb -in all.pep.cdhit99.fas -dbtype prot -out prot_db
-blastx -query PSRP-1.ref.fas -db prot_db -out PSRP-1.blast.out -outfmt 6 -evalue 1e-20 -num_threads 1
-python extract_blast_hits.py PSRP-1.blast.out
-cat PSRP-1.ref.fas PSRP-1.oro.fas >PSRP-1.pep.combined.fas
-mafft PSRP-1.pep.combined.fas >PSRP-1.aln1.fas
-pal2nal PSRP-1.aln1.fas PSRP-1.cds.combined.fas >PSRP-1.cds.aln1.fas
-iqtree3 -s PSRP-1.cds.aln1.fas -B 1000
+#example bash file
+blastx -query $1.cds.ref.fas -db prot_db -out $1.blast.out -outfmt 6 -evalue 1e-20 -num_threads 1
+python extract_blast_hits.py $1.blast.out
+cat $1.pep.ref.fas $1.oro.pep.fas >$1.raw.pep.fas
+cat $1.cds.ref.fas $1.oro.cds.fas >$1.raw.cds.fas
+mafft $1.raw.pep.fas >$1.pep.aln1.fas
+perl ../../programs/pal2nal.v14/pal2nal.pl $1.pep.aln1.fas $1.raw.cds.fas -output fasta >$1.cds.aln1.fas
+iqtree3 -s $1.cds.aln1.fas -B 1000
 ```
 
 2. Remove N-terminal pep sequence in plastid-targeted genes. 
