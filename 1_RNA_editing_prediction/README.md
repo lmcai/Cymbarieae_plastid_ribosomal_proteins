@@ -8,4 +8,4 @@ Usage for each species:
 ```
 python prepact_output_process.py PREPACT3_Triaenophora_shennongjiaensis.html Triaenophora_shennongjiaensis
 ```
-This will generate a csv file for each species, containing the location of editing site. This csv file can be processed by 'post_PREPACT_masking.py' to mask the raw plastid genome for downstream analysis.
+This will generate a csv file for each species, containing the location of editing site. This csv file can be processed by `post_PREPACT_masking.py` to mask the raw plastid genome for downstream analysis.
