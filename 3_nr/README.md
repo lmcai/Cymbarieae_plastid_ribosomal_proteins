@@ -14,6 +14,11 @@ cat $1.cds.ref.fas $1.oro.cds.fas >$1.raw.cds.fas
 mafft $1.raw.pep.fas >$1.pep.aln1.fas
 perl ../../programs/pal2nal.v14/pal2nal.pl $1.pep.aln1.fas $1.raw.cds.fas -output fasta >$1.cds.aln1.fas
 iqtree3 -s $1.cds.aln1.fas -B 1000
+
+#reorder alignment for curation
+module load python/3.8
+python ../../programs/PhyloHerb/phyloherb.py -m order -t $1.cds.aln1.fas.treefile -i ./ -o ./ -suffix $1.cds.aln1.fas
+#check out the $1.cds.aln1.ordered.fas
 ```
 
 2. Remove N-terminal pep sequence in plastid-targeted genes. 
