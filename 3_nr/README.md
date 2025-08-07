@@ -25,7 +25,7 @@ python ../../programs/PhyloHerb/phyloherb.py -m order -t $1.cds.aln1.fas.treefil
 
 N-terminal targeting peptides were identified using the webserver of TargetP-2.0 (https://services.healthtech.dtu.dk/services/TargetP-2.0/). This will generate a gff3 file with the cleavage site (CS) reported.
 
-To remove these peptides from alignments, apply the python script `n-terminal_pp_removal.py`. This will result in *.trimmed.fas for downstream analyses.
+To remove these peptides from alignments, apply the python script `n-terminal_pp_removal.py`. This will result in *.cleaned.fas for downstream analyses.
 
 3. Generating final clean codon alignments for molecular evolutionary analyses. These sequences do not contain N-terminal pep seq (see above). Then, using the phylogeny from the first step, non-homologous/fragmented sequences were removed manually.
 
