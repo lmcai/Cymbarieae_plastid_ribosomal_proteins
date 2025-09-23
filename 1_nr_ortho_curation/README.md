@@ -23,7 +23,7 @@ python ../../programs/PhyloHerb/phyloherb.py -m order -t $1.cds.aln1.fas.treefil
 
 2. Remove N-terminal pep sequence in plastid-targeted genes. 
 
-N-terminal targeting peptides were identified using the webserver of TargetP-2.0 (https://services.healthtech.dtu.dk/services/TargetP-2.0/). This will generate a gff3 file with the cleavage site (CS) reported.
+N-terminal targeting peptides were identified using the webserver of TargetP-2.0 (https://services.healthtech.dtu.dk/services/TargetP-2.0/). This generated a gff3 file with the cleavage site (CS) reported in `NuCP_TargetP.gff3`.
 
 To remove these peptides from alignments, apply the python script `n-terminal_pp_removal.py`. This will result in *.cleaned.fas for downstream analyses.
 
