@@ -1,4 +1,4 @@
-# Nuclear-encoded plastid-targeted proteins
+# Nuclear-encoded plastid-targeted proteins curation
 
 We collected transcriptomes and genomes from public databases and retrieved three types of proteins to investigate their molecular evolution: Nuclear-encoded plastid-targeted ribosomal protein, Nuclear-encoded cytosol-targeted ribosomal protein, Nuclear-encoded plastid-targeted other protein following [Tressel et al (2025)](https://www.sciencedirect.com/science/article/pii/S1055790324002732).
 

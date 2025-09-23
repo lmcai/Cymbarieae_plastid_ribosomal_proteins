@@ -21,3 +21,4 @@ TransDecoder.LongOrfs -t test.trinity.fasta
 TransDecoder.Predict -t transcripts.fasta
 ```
 
+These predicted CDS were used to search for target genes, see `1_nr_ortho_curation` for details
