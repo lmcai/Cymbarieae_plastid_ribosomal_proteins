@@ -25,6 +25,6 @@ cdskit mask --codontable 1 -s $1.OroFabGer_NT.trimmed.fas -o $1.trimmed_masked.f
 
 
 #csubst analysis
-####csubst analyze --alignment_file $1.trimmed_masked.fas --rooted_tree_file $1.rooted.tre --foreground $1.foregound.txt --fg_exclude_wg no --fg_stem_only no --cutoff_stat 'OCNany2spe,1.5|omegaCany2spe,3.0' --max_arity 10 --threads 4
+####csubst analyze --alignment_file $1.trimmed_masked.fas --rooted_tree_file $1.rooted.tre --foreground $1.foregound.txt --fg_exclude_wg no --fg_stem_only no --cutoff_stat 'OCNany2spe,3.0|omegaCany2spe,3.0' --max_arity 10 --threads 4
 
 cd /Users/limingcai/Downloads/
