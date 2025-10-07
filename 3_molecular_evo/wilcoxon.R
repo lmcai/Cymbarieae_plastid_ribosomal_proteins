@@ -68,3 +68,5 @@ control= df_long[!grepl("^(cymbaria_daurica|cymbaria_mongolica|monochasma_sheare
 CpPS_omega_p=wilcox.test(ingroup$value[ingroup$`Gene category`=='Photosystem'], control$value[control$`Gene category`=='Photosystem'],)$p.value
 CpRP_omega_p=wilcox.test(ingroup$value[ingroup$`Gene category`=='Ribosomal'], control$value[control$`Gene category`=='Ribosomal'],)$p.value
 
+p=c(NuCyRP_dN_p,NuCyRP_dS_p,NuCyRP_omega_p,NuCpOT_dN_p,NuCpOT_dS_p,NuCpOT_omega_p,NuCpRP_dN_p,NuCpRP_dS_p,NuCpRP_omega_p,CpPS_dN_p,CpPS_dS_p,CpPS_omega_p,CpRP_dN_p,CpRP_dS_p,CpRP_omega_p)
+p.adjust(p,method='fdr')
