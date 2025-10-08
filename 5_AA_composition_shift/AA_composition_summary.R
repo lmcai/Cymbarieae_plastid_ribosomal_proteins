@@ -18,6 +18,7 @@ alignment <- readAAStringSet("CpRP.translated.fasta")
 mat <- as.matrix(alignment)
 mat <- toupper(mat)
 
+################################
 # Define focal and reference taxa
 #focal_species <- c("Cymbaria_daurica",
 #          "Cymbaria_mongolica",
@@ -53,6 +54,64 @@ focal_species <-c("C_macrophylla",
 "H_bilobata",
 "eurosids_ancestral")
 
+focal_species <-c("Acosmium_lentiscifolium_RB03", 
+"Centrolobium_tomentosum_RB34", 
+"Stylosanthes_scabra_BA14", 
+"Platymiscium_pubescens_RB41", 
+"Dalbergia_nigra_RB26", 
+"Poiretia_bahiana_BA08", 
+"Zornia_myriadena_BA12", 
+"Dalea_aurea_TX01", 
+"Eysenhardtia_texana_C19-1", 
+"Dermatophyllum_secundiflorum_DASM", 
+"Clitoria_mariana_TX13", 
+"Periandra_mediterranea_MG02", 
+"Dahlstedtia_pinnata_RB25", 
+"Trifolium_pratense_CAVS", 
+"Dipogon_lignosus_TX08", 
+"Macroptilium_cf._erythroloma_MG08", 
+"Phaseolus_acutifolius_PHAS", 
+"Myrocarpus_frondosus_RB51", 
+"Strongylodon_macrobotrys_RB50", 
+"Erythrina_herbacea_ERHA", 
+"Platycyamus_regnellii_RB33", 
+"Coursetia_rostrata_BA02", 
+"Luetzelburgia_bahiensis_BA04", 
+"Vatairea_guianensis_RB37", 
+"Sweetia_fruticosa_RB06", 
+"Baptisia_sp._B23-2", 
+"Camoensia_scandens_RB32", 
+"Bowdichia_virgilioides_RB16", 
+"Diplotropis_ferruginea_MG04", 
+"Cyclolobium_brasiliense_RB11", 
+"Poecilanthe_parviflora_RB09", 
+"Harpalyce_brasiliana_MG11", 
+"Tabaroa_caatingicola_BA01", 
+"Ormosia_bahiensis_BA05", 
+"Exostyles_venusta_RB08", 
+"Holocalyx_balansae_RB30", 
+"Zollernia_ilicifolia_RB07", 
+"Harleyodendron_unifoliolatum_BA17", 
+"Andira_humilis_MG14", 
+"Hymenolobium_janeirense_BA06", 
+"Papilionoideae_ancestral")
+
+focal_species <-c("Clitoria_mariana_TX13", 
+"Periandra_mediterranea_MG02", 
+"Dahlstedtia_pinnata_RB25", 
+"Trifolium_pratense_CAVS", 
+"Dipogon_lignosus_TX08", 
+"Macroptilium_cf._erythroloma_MG08", 
+"Phaseolus_acutifolius_PHAS", 
+"Myrocarpus_frondosus_RB51", 
+"Strongylodon_macrobotrys_RB50", 
+"Erythrina_herbacea_ERHA", 
+"Platycyamus_regnellii_RB33", 
+"Coursetia_rostrata_BA02",
+"Papilionoideae_ancestral")
+
+###############################################
+#write filtered sites showing substitution in focal groups
 sub_mat <- mat[focal_species, , drop = FALSE]
 
 # Identify invariable sites among these taxa
@@ -105,6 +164,63 @@ focal_species <-c("C_macrophylla",
 "P_tetragonum", 
 "H_bilobata")
 ref_species <- "eurosids_ancestral"
+
+focal_species <-c("Acosmium_lentiscifolium_RB03", 
+"Centrolobium_tomentosum_RB34", 
+"Stylosanthes_scabra_BA14", 
+"Platymiscium_pubescens_RB41", 
+"Dalbergia_nigra_RB26", 
+"Poiretia_bahiana_BA08", 
+"Zornia_myriadena_BA12", 
+"Dalea_aurea_TX01", 
+"Eysenhardtia_texana_C19-1", 
+"Dermatophyllum_secundiflorum_DASM", 
+"Clitoria_mariana_TX13", 
+"Periandra_mediterranea_MG02", 
+"Dahlstedtia_pinnata_RB25", 
+"Trifolium_pratense_CAVS", 
+"Dipogon_lignosus_TX08", 
+"Macroptilium_cf._erythroloma_MG08", 
+"Phaseolus_acutifolius_PHAS", 
+"Myrocarpus_frondosus_RB51", 
+"Strongylodon_macrobotrys_RB50", 
+"Erythrina_herbacea_ERHA", 
+"Platycyamus_regnellii_RB33", 
+"Coursetia_rostrata_BA02", 
+"Luetzelburgia_bahiensis_BA04", 
+"Vatairea_guianensis_RB37", 
+"Sweetia_fruticosa_RB06", 
+"Baptisia_sp._B23-2", 
+"Camoensia_scandens_RB32", 
+"Bowdichia_virgilioides_RB16", 
+"Diplotropis_ferruginea_MG04", 
+"Cyclolobium_brasiliense_RB11", 
+"Poecilanthe_parviflora_RB09", 
+"Harpalyce_brasiliana_MG11", 
+"Tabaroa_caatingicola_BA01", 
+"Ormosia_bahiensis_BA05", 
+"Exostyles_venusta_RB08", 
+"Holocalyx_balansae_RB30", 
+"Zollernia_ilicifolia_RB07", 
+"Harleyodendron_unifoliolatum_BA17", 
+"Andira_humilis_MG14", 
+"Hymenolobium_janeirense_BA06") 
+ref_species <- "Papilionoideae_ancestral"
+
+focal_species <-c("Clitoria_mariana_TX13", 
+"Periandra_mediterranea_MG02", 
+"Dahlstedtia_pinnata_RB25", 
+"Trifolium_pratense_CAVS", 
+"Dipogon_lignosus_TX08", 
+"Macroptilium_cf._erythroloma_MG08", 
+"Phaseolus_acutifolius_PHAS", 
+"Myrocarpus_frondosus_RB51", 
+"Strongylodon_macrobotrys_RB50", 
+"Erythrina_herbacea_ERHA", 
+"Platycyamus_regnellii_RB33", 
+"Coursetia_rostrata_BA02")
+ref_species <- "Papilionoideae_ancestral"
+
 freq_list <- lapply(names(aln), function(sp) {
   seq_vec <- mat[sp, ]
   freq <- table(factor(seq_vec, levels = aa_letters))
