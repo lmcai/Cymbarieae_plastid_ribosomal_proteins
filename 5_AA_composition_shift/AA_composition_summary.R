@@ -131,12 +131,12 @@ mat <- as.matrix(aln)
 aa_letters <- c("A","R","N","D","C","Q","E","G","H","I","L",
                 "K","M","F","P","S","T","W","Y","V")
 
-#focal_species <- c("Cymbaria_daurica",
-#                   "Cymbaria_mongolica",
-#                   "Monochasma_Sheareri",
-#                   "Schwalbea_americana",
-#                   "Siphonostegia_chinensis")
-#ref_species <- "Orobanchaceae_ancestral"
+focal_species <- c("Cymbaria_daurica",
+                   "Cymbaria_mongolica",
+                   "Monochasma_Sheareri",
+                   "Schwalbea_americana",
+                   "Siphonostegia_chinensis")
+ref_species <- "Orobanchaceae_ancestral"
 
 focal_species <-c("C_macrophylla", 
 "E_cheilantifolium", 
@@ -163,7 +163,7 @@ focal_species <-c("C_macrophylla",
 "P_myrrhifolium", 
 "P_tetragonum", 
 "H_bilobata")
-ref_species <- "eurosids_ancestral"
+ref_species <- "Geraniaceae_ancestral"
 
 focal_species <-c("Acosmium_lentiscifolium_RB03", 
 "Centrolobium_tomentosum_RB34", 
@@ -244,8 +244,9 @@ colors <- c("Other" = "grey", "Focal Lineage" = "red", "Orobanchaceae_ancestral"
 
 # --------- Dot plot ----------
 ggplot(aa_freq_df, aes(x = amino_acid, y = frequency, color = group)) +
-  geom_point(size = 1.5, alpha = 0.6, position = position_jitter(width = 0.2, height = 0)) +
+  geom_point(size = 1, alpha = 0.5, position = position_jitter(width = 0.2, height = 0)) +
   scale_color_manual(values = colors) +
+  scale_y_continuous(limits = c(0, 0.15)) +   # y-axis limit
   theme_bw(base_size = 14) +
   theme(axis.text.x = element_text(angle = 45, hjust = 1)) +
   labs(title = "Amino Acid Frequencies at Variable Sites",
