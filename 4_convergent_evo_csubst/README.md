@@ -6,3 +6,8 @@ Codon aligments from Tressel et al 2025 (50-kb Inversion clade) and Weng et al 2
 ```
 csubst analyze --alignment_file gene.trimmed_masked.fas --rooted_tree_file gene.rooted.tre --foreground gene.foregound.txt --fg_exclude_wg no --fg_stem_only no --cutoff_stat 'OCNany2spe,3.0|omegaCany2spe,3.0' --max_arity 10 --threads 4
 ```
+
+To identify convergently evolved sites, the following command was used:
+```
+RPL1_csubst % csubst site --alignment_file RPL1.trimmed_masked.fas --rooted_tree_file RPL1.rooted.tre --pdb besthit --cb_file csubst_cb_5.tsv --branch_id fg
+```
