@@ -110,6 +110,8 @@ focal_species <-c("Clitoria_mariana_TX13",
 "Coursetia_rostrata_BA02",
 "Papilionoideae_ancestral")
 
+focal_species <-c("Silene_noctiflora","Silene_conica","Silene_ancestral")
+
 ###############################################
 #write filtered sites showing substitution in focal groups
 sub_mat <- mat[focal_species, , drop = FALSE]
@@ -220,6 +222,9 @@ focal_species <-c("Clitoria_mariana_TX13",
 "Platycyamus_regnellii_RB33", 
 "Coursetia_rostrata_BA02")
 ref_species <- "Papilionoideae_ancestral"
+
+focal_species <-c("Silene_noctiflora","Silene_conica")
+ref_species <- "Silene_fast"
 
 freq_list <- lapply(names(aln), function(sp) {
   seq_vec <- mat[sp, ]
