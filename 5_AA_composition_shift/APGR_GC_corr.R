@@ -1,20 +1,15 @@
 # This script generates a 4-panel dot plot showing the relationship between
 # GC content and the usage frequency of four GC-rich amino acids (A, P, G, R).
 
-# 1. Load the necessary library
-# 'tidyverse' includes ggplot2 for plotting and dplyr/tidyr for data manipulation.
-if (!requireNamespace("tidyverse", quietly = TRUE)) {
-    install.packages("tidyverse")
-}
 library(tidyverse)
 
-# 2. Define Sample Data
+##########################
+#I. plot the data
+
 # Read the data from the string
 data_df <- read.csv(text = data_string, header = TRUE, strip.white = TRUE)
 
-# 3. Data Transformation (Reshaping)
-# Use pivot_longer to convert the wide data format (where each amino acid is a column)
-# into a long format suitable for faceting, selecting only the target amino acids.
+# Data Transformation (Reshaping)
 target_amino_acids <- c("A", "P", "G", "R")
 
 long_df <- data_df %>%
@@ -29,7 +24,7 @@ long_df <- data_df %>%
   # Convert clade to a factor for discrete coloring
   mutate(clade = factor(clade))
 
-# 4. Create the Multi-Panel Dot Plot (ggplot2)
+# Create the Multi-Panel Dot Plot (ggplot2)
 gc_plot <- ggplot(long_df, aes(x = GC, y = Frequency)) +
   # Add the scatter plot points
   geom_point(aes(color = clade), size = 1.5, alpha = 0.8) +
@@ -61,15 +56,10 @@ gc_plot <- ggplot(long_df, aes(x = GC, y = Frequency)) +
   # Set the X-axis to cover a typical GC content range
   scale_x_continuous(limits = c(32.5, 47.5))
 
-# 5. Display the plot
 print(gc_plot)
 
-# Note: If running this script in a local R environment, replace the
-# 'read.csv(text = data_string, ...)' block with 'read.csv("your_data_file.csv", header=TRUE)'
-# after ensuring the 'tidyverse' package is installed.
-
 ########################################
-#GLMM test
+#II. LMM test
 library(lme4)
 # lmerTest is used to get p-values for the fixed effects in LMMs
 library(lmerTest) 
@@ -86,7 +76,7 @@ data_df <- data_df %>%
     Species = factor(Species)
   )
 
-# 3. Define the Amino Acids and the function to run the LMM
+# Define the Amino Acids and the function to run the LMM
 target_amino_acids <- c("A", "P", "G", "R")
 results_list <- list()
 
@@ -95,23 +85,11 @@ results_list <- list()
 # This prevents the fixed effect (GC) from being inflated by between-clade differences.
 
 for (aa in target_amino_acids) {
-  # Construct the formula dynamically
   formula <- as.formula(paste(aa, "~ GC + (1 + GC | clade)"))
-  
-  # Run the Linear Mixed-Effects Model
-  # Note: The model is more complex and may throw a warning, but should converge.
   model <- lmer(formula, data = data_df)
-  
-  # Calculate R-squared metrics
   r_squared <- r.squaredGLMM(model)
-  
-  # Extract results for the fixed effect (GC)
   model_summary <- summary(model)
-  
-  # Find the row corresponding to the 'GC' fixed effect
   gc_row <- model_summary$coefficients["GC", ]
-  
-  # Store relevant metrics, including R-squared
   results_list[[aa]] <- data.frame(
     AminoAcid = aa,
     Estimate = gc_row["Estimate"],
@@ -123,7 +101,7 @@ for (aa in target_amino_acids) {
   )
 }
 
-# 4. Combine and format results
+# Combine and format results
 results_df <- do.call(rbind, results_list)
 
 # Add a significance column
@@ -141,7 +119,7 @@ results_df <- results_df %>%
     R2_Conditional = round(R2_Conditional, 3)
   )
 
-# 5. Output the results
+# Output the results
 cat("
 ======================================================================
 Mixed-Effects Regression (LMM) with RANDOM SLOPES Results using lme4
