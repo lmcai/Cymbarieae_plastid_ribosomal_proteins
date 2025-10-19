@@ -129,7 +129,7 @@ filtered_fasta <- "CpRP.Cymbarieae_mutate.fasta"
 aln <- readAAStringSet(filtered_fasta)
 mat <- as.matrix(aln)
 
-# --------- Compute amino acid frequencies ----------
+# Compute amino acid frequencies
 aa_letters <- c("A","R","N","D","C","Q","E","G","H","I","L",
                 "K","M","F","P","S","T","W","Y","V")
 
@@ -242,12 +242,24 @@ aa_freq_df <- do.call(rbind, freq_list)
 aa_freq_df$group <- ifelse(aa_freq_df$species %in% focal_species, "Focal Lineage",
                            ifelse(aa_freq_df$species == ref_species, "Orobanchaceae_ancestral", "Other"))
 
+#for fabaceae
+aa_freq_df$group = rep('temp',980)
+other_sp=c("Ateleia_glazioveana_RB01",
+"Trischidium_molle_MG21",
+"Amburana_cearensis_RB14",
+"Myrospermum_sousanum_MYSM",
+"Myroxylon_balsamum_RB29",
+"Dipteryx_alata_RB24",
+"Parkinsonia_aculeata_TX04")
+aa_freq_df$group[aa_freq_df$species %in% focal_species]='Focal Lineage'
+aa_freq_df$group[aa_freq_df$species %in% other_sp]='Other'
+
 # To control plotting order: grey first, red second, blue last
 aa_freq_df$group <- factor(aa_freq_df$group, levels = c("Other", "Focal Lineage", "Orobanchaceae_ancestral"))
 
 colors <- c("Other" = "grey", "Focal Lineage" = "red", "Orobanchaceae_ancestral" = "blue")
 
-# --------- Dot plot ----------
+# PLOT
 ggplot(aa_freq_df, aes(x = amino_acid, y = frequency, color = group)) +
   geom_point(size = 1, alpha = 0.5, position = position_jitter(width = 0.2, height = 0)) +
   scale_color_manual(values = colors) +
@@ -258,3 +270,36 @@ ggplot(aa_freq_df, aes(x = amino_acid, y = frequency, color = group)) +
        x = "Amino Acid",
        y = "Frequency",
        color = "Species Group")
+    
+    
+################
+#test significance of difference Wilcox rank sum
+aa_freq_df_filtered <- aa_freq_df %>%
+  filter(group %in% c("Other", "Focal Lineage")) %>%
+  mutate(group = factor(group)) 
+
+
+wilcox_results <- aa_freq_df_filtered %>%
+  group_by(amino_acid) %>%
+  summarise(
+    groups_present = n_distinct(group),
+    p_value = if(groups_present == 2) {
+      wilcox.test(frequency ~ group, data = cur_data(), exact = FALSE)$p.value
+    } else {
+      NA_real_
+    },
+    W_statistic = if(groups_present == 2) {
+      wilcox.test(frequency ~ group, data = cur_data(), exact = FALSE)$statistic
+    } else {
+      NA_real_
+    },
+    .groups = 'drop'
+  ) %>%
+  mutate(
+    p_adj_bonferroni = p.adjust(p_value, method = "bonferroni"),
+    significant_0.05 = ifelse(is.na(p_adj_bonferroni), "N/A", 
+                              ifelse(p_adj_bonferroni < 0.05, "Yes", "No"))
+  )
+
+#output
+print(wilcox_results)
