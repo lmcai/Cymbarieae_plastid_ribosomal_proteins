@@ -7,7 +7,7 @@ library(tidyverse)
 #I. plot the data
 
 # Read the data from the string
-data_df <- read.csv(text = data_string, header = TRUE, strip.white = TRUE)
+data_df <- read.csv('ribosomal_proteins_aa_frequency.csv', text = data_strin''g, header = TRUE, strip.white = TRUE)
 
 # Data Transformation (Reshaping)
 target_amino_acids <- c("A", "P", "G", "R")
