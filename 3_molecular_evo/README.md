@@ -15,7 +15,7 @@ Multi-species CDS alignments were converted into multiple two-taxon PHYLIP-forma
 | Plastid | *Erythranthe lutea* |
 | Nuclear | *Mimulus guttatus* |
 
-Output files are named sequentially (e.g., `1.phy`, `2.phy`, …), each corresponding to a single gene × species comparison.
+Output files are named sequentially (e.g., ([1.phy](./1.phy)), ([2.phy](./2.phy)), …), each corresponding to a single gene × species comparison.
 
 ---
 
@@ -28,7 +28,7 @@ A Bash pipeline was used to batch-run codeml in pairwise mode across all numbere
 - Executes `codeml` in pairwise mode (`runmode = -2`)
 - Stores all outputs as `*.results.txt` in `codeml_main_results/`
 
-### codeml parameter configuration (`codeml.ctl`)
+### codeml parameter configuration ([codeml.ctl](./codeml.ctl))
 ```text
 runmode   = -2    # pairwise mode
 seqtype   = 1     # codons
