@@ -1,4 +1,4 @@
-      seqfile = 11.phy
+      seqfile = 1.phy
      treefile = tree.txt
       outfile = results.txt
 
