@@ -15,7 +15,7 @@ Multi-species CDS alignments were converted into multiple two-taxon PHYLIP-forma
 | Plastid | *Erythranthe lutea* |
 | Nuclear | *Mimulus guttatus* |
 
-Output files are named sequentially (e.g., ([1.phy](./1.phy)), ([2.phy](./2.phy)), …), each corresponding to a single gene × species comparison.
+Output files are named sequentially (e.g., [1.phy](./1.phy), [2.phy](./2.phy), …), each corresponding to a single gene × species comparison.
 
 ---
 
