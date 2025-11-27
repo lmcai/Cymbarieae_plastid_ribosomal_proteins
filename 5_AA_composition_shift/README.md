@@ -24,4 +24,4 @@ Run the R script `APGR_GC_corr.R` to perform the test on ribosomal proteins and 
 
 # III. Quantify AA transition flux
 
-To quantify the substitution between each AA pairs, we apply yhe python script `AA_flux.py` to the ancestral sequence reconstruction from step I above to count the pairwise AA subsitution within each focal clade of Cymbarieae, fast-evolving Silene, 50 kb-inversion Papilionoideae, and Geraniaceae.
+To quantify the substitution between each AA pairs, we apply yhe python script `AA_flux.py` to the ancestral sequence reconstruction from step I above to count the pairwise AA subsitution within each focal clade of Cymbarieae, fast-evolving Silene, 50 kb-inversion Papilionoideae, and Geraniaceae. The positions of each substitution type can be identified by running `AA_flux_position.py`.
