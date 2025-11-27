@@ -84,7 +84,3 @@ sub_df = pd.DataFrame(
     [{"substitution": k, "count": v} for k, v in subs.items()]
 )
 sub_df.to_csv("Fabaceae_substitution_type_counts.csv", index=False)
-
-#print("\nWritten:")
-#print(" - Cymbarieae_branch_substitution_summary.csv (per branch counts)")
-#print(" - Cymbarieae_substitution_type_counts.csv (AA→AA counts)")
