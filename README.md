@@ -7,6 +7,7 @@ Relaxed selection on plastid ribosomal proteins drives coordinated cyto-nuclear 
 Reach out to Liming Cai (daybreak.chua@gmail.com) if you have any questions.
 
 Content:
+
 0_pt_nr_data_assembly: Command used to extact ortholog sequences from plastid.
 
 1_nr_ortho_curation: Command used to extact ortholog sequences from plastid nuclear transcriptomes and remove N-terminal peptides.
