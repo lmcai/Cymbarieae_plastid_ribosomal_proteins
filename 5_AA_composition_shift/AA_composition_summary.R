@@ -114,7 +114,7 @@ focal_species <-c("Silene_noctiflora","Silene_conica","Silene_ancestral")
 
 focal_species <-c("Cymbaria","Monochasma")
 
-focal_Species <- c("BA04",
+focal_species <- c("BA04",
 "C19",
 "MG21",
 "RB01",
@@ -125,7 +125,33 @@ focal_Species <- c("BA04",
 "GY01",
 "BA02",
 "AS01",
-"BA08")
+"BA08",
+"BA01",
+"MG04",
+"DASM",
+"RB26",
+"RB34",
+"MG14",
+"TX01",
+"RB11",
+"RB50",
+"RB06",
+"RB37",
+"BA17",
+"RB30",
+"RB07",
+"RB08",
+"RB16",
+"BA05",
+"MG11",
+"RB09",
+"RB32",
+"BA12",
+"CAVS",
+"RB33",
+"MG02",
+"TR01",
+"WF01")
 ###############################################
 #write filtered sites showing substitution in focal groups
 sub_mat <- mat[focal_species, , drop = FALSE]
@@ -240,6 +266,20 @@ ref_species <- "Papilionoideae_ancestral"
 focal_species <-c("Silene_noctiflora","Silene_conica")
 ref_species <- "Silene_fast"
 
+focal_species <-c("BA04",
+"C19",
+"MG21",
+"RB01",
+"ERHA",
+"MG08",
+"TX08",
+"TX13",
+"GY01",
+"BA02",
+"AS01",
+"BA08")
+ref_species <- "ancestral_papilion"
+
 freq_list <- lapply(names(aln), function(sp) {
   seq_vec <- mat[sp, ]
   freq <- table(factor(seq_vec, levels = aa_letters))
@@ -265,6 +305,13 @@ other_sp=c("Ateleia_glazioveana_RB01",
 "Myroxylon_balsamum_RB29",
 "Dipteryx_alata_RB24",
 "Parkinsonia_aculeata_TX04")
+other_sp=c("CC01",
+"TX04",
+"MYSM",
+"RB14",
+"RB29",
+"RB51",
+"RB24")
 aa_freq_df$group[aa_freq_df$species %in% focal_species]='Focal Lineage'
 aa_freq_df$group[aa_freq_df$species %in% other_sp]='Other'
 
