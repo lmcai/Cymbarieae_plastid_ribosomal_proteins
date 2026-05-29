@@ -112,6 +112,20 @@ focal_species <-c("Clitoria_mariana_TX13",
 
 focal_species <-c("Silene_noctiflora","Silene_conica","Silene_ancestral")
 
+focal_species <-c("Cymbaria","Monochasma")
+
+focal_Species <- c("BA04",
+"C19",
+"MG21",
+"RB01",
+"ERHA",
+"MG08",
+"TX08",
+"TX13",
+"GY01",
+"BA02",
+"AS01",
+"BA08")
 ###############################################
 #write filtered sites showing substitution in focal groups
 sub_mat <- mat[focal_species, , drop = FALSE]
