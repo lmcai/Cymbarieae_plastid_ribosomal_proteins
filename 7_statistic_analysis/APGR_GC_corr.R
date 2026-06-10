@@ -7,7 +7,7 @@ library(tidyverse)
 #I. plot the data
 
 # Read the data from the string
-data_df <- read.csv('ribosomal_proteins_aa_frequency.csv', text = data_strin''g, header = TRUE, strip.white = TRUE)
+data_df <- read.csv('../5_AA_composition_shift/ribosomal_proteins_aa_frequency.csv', text = data_strin''g, header = TRUE, strip.white = TRUE)
 
 # Data Transformation (Reshaping)
 target_amino_acids <- c("A", "P", "G", "R")
@@ -63,7 +63,7 @@ print(gc_plot)
 library(lme4)
 # lmerTest is used to get p-values for the fixed effects in LMMs
 library(lmerTest) 
-data_df=read.csv('other_proteins_aa_frequency.csv')
+data_df=read.csv('../5_AA_composition_shift/other_proteins_aa_frequency.csv')
 #consolidate back to phylogenetic groups
 data_df$clade[data_df$clade=='2']='1'
 data_df$clade[data_df$clade=='4']='3'
