@@ -79,7 +79,7 @@ df=as.data.frame(x)
 lmm_model <- lmer(
 	ddg ~ mutation_type * gene * surface_or_buried +
 	taxon +                     # treat taxon as fixed
-	(1 | file_name),            # random protein context
+	(1 | file_name),            # file name as protein identity
 	data = df
 )
 lm_model <- lm(
