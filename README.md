@@ -2,7 +2,7 @@
 
 This repository contains bioinformatic pipelines and commands to generate the results in the following research article:
 
-Relaxed selection on plastid ribosomal proteins drives coordinated cyto-nuclear rate shifts in parasitic plant Cymbarieae (Orobanchaceae)
+Arnav Chaudhari, Palash Sethi, Yvemirca Vilbrun, Juannan Zhou, Liming Cai. Trade-off between function and synthesis cost leads to convergent shift of amino acid composition in plastid ribosomal proteins. bioxiv###
 
 Reach out to Liming Cai (daybreak.chua@gmail.com) if you have any questions.
 
