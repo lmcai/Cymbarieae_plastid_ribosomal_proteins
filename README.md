@@ -2,7 +2,7 @@
 
 This repository contains bioinformatic pipelines and commands to generate the results in the following research article:
 
-Arnav Chaudhari, Palash Sethi, Yvemirca Vilbrun, Juannan Zhou, Liming Cai. **Synthesis cost is a hidden driver of convergent amino acid composition in plastid ribosomal proteins**. bioxiv###
+Arnav Chaudhari, Palash Sethi, Yvemirca Vilbrun, Juannan Zhou, Liming Cai. **Synthesis cost is a hidden driver of convergent amino acid composition in plastid ribosomal proteins**. bioxiv (https://doi.org/10.64898/2026.08.25.747160)
 
 Reach out to Liming Cai (daybreak.chua@gmail.com) if you have any questions.
 
