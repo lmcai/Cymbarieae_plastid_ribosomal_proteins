@@ -18,7 +18,7 @@ iqtree3 -s CpRP.AA.fas -asr -te Oro.pt.conc.trimmed.fasta.tre -redo
 
 To quantify the substitution between each AA pairs, we apply yhe python script `AA_flux.py` to the ancestral sequence reconstruction from step I above to count the pairwise AA subsitution within each focal clade of Cymbarieae, fast-evolving Silene, 50 kb-inversion Papilionoideae, and Geraniaceae. The positions of each substitution type can be identified by running `AA_flux_position.py`.
 
-# III. Mutation spectrum
+# III. Codon mutation spectrum
 
 Using a reference species tree, reconstruct ancestral codon sequences in IQTREE. Here, the input tree is rooted, and each internal node is labeled so that it is easy to process these sequences in subsequent steps.
 ```
