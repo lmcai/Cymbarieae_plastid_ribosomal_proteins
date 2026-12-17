@@ -24,3 +24,14 @@ Using a reference species tree, reconstruct ancestral codon sequences in IQTREE.
 ```
 iqtree3 -s CpRP.cds.fas -st CODON11 -te Oro.pt.conc.trimmed.fasta.tre -asr
 ```
+Then use `AG_flux.py` to count 
+
+```
+python /Users/limingcai/Downloads/AG_flux.py --state result/CpRP.Cymbarieae.codon.state --tree data/CpRP.Cymbarieae.labeled.tre --aln data/CpRP.Cymbarieae.codon.fas --ancestor Orobanchaceae --clade-root Cymbarieae --out CpRP.Cymbarieae.AG_flux
+
+python /Users/limingcai/Downloads/AG_flux.py --state result/CpRP.Fabaceae.codon.state  --tree data/CpRP.Fabaceae_filtered.labeled.tre  --aln data/CpRP.Fabaceae_filtered.cds.fas --ancestor papilionoideae --clade-root node11 --out CpRP.Fabaceae.AG_flux
+
+python /Users/limingcai/Downloads/AG_flux.py --state result/CpRP.Geraniaceae.codon.state  --tree data/CpRP.Geranium.labeled.tre  --aln data/CpRP.Geranium.cds.fas --ancestor eurosids --clade-root Geranium --out CpRP.Geraium.AG_flux
+
+python /Users/limingcai/Downloads/AG_flux.py --state result/CpRP.Silene.codon.state --tree data/CpRP.Silene.cds.fas.labeled.tre  --aln data/CpRP.Silene.cds.fas --ancestor silene --clade-root silene_fast --out CpRP.Silene.AG_flux
+```
