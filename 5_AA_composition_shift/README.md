@@ -9,7 +9,7 @@ We assessed the potential shifts of AA composition in focal groups using the anc
 
 2. Using a reference species tree, reconstruct ancestral AA sequences in IQTREE. Here, the input tree is rooted, and each internal node is labeled so that it is easy to process these sequences in subsequent steps.
 ```
-iqtree2 -s CpRP.AA.fas -asr -te Oro.pt.conc.trimmed.fasta.tre -redo
+iqtree3 -s CpRP.AA.fas -asr -te Oro.pt.conc.trimmed.fasta.tre -redo
 ```
 
 3. The above IQTREE command should generate a .state file, which can be processed with `AA_composition_summary.R` to filter for sites showing substitution in the focal group and then plotting a AA composition dotplot as output.
@@ -22,5 +22,5 @@ To quantify the substitution between each AA pairs, we apply yhe python script `
 
 Using a reference species tree, reconstruct ancestral codon sequences in IQTREE. Here, the input tree is rooted, and each internal node is labeled so that it is easy to process these sequences in subsequent steps.
 ```
-iqtree2 -s CpRP.cds.fas -st CODON11 -te Oro.pt.conc.trimmed.fasta.tre -asr
+iqtree3 -s CpRP.cds.fas -st CODON11 -te Oro.pt.conc.trimmed.fasta.tre -asr
 ```
