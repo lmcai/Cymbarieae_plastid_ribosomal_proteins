@@ -93,7 +93,7 @@ This will generate one tsv file that sums up all substitutions for all branches 
 
 ```
 ****************************************************
-*This is an abandoned analyses in the initial submission,
+*This is an analyses in the initial submission to generate Fig.3,
 *but removed in the revised version. Archival purpose onlyl.
 *We applied the python script `AA_flux.py` to the ancestral 
 *sequence reconstruction from step I above to count the pairwise 
