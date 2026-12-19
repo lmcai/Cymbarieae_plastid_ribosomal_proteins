@@ -91,6 +91,7 @@ python3 mapnh2tsv.py \
 
 This will generate one tsv file that sums up all substitutions for all branches in the focal clade. Those tsv files can be found under `result/*.sub_counts.tsv`
 
+```
 ****************************************************
 *This is an abandoned analyses in the initial submission,
 *but removed in the revised version. Archival purpose onlyl.
@@ -100,7 +101,7 @@ This will generate one tsv file that sums up all substitutions for all branches 
 *Silene, 50 kb-inversion Papilionoideae, and Geraniaceae. The positions 
 *of each substitution type can be identified by running `AA_flux_position.py`.
 ****************************************************
-
+```
 # III. Codon mutation spectrum
 
 Using a reference species tree, reconstruct ancestral codon sequences in IQTREE. Here, the input tree is rooted, and each internal node is labeled so that it is easy to process these sequences in subsequent steps.
