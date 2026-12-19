@@ -1,0 +1,193 @@
+IQ-TREE 3.0.1 built Jul  9 2025
+
+Input file name: CpRP.Cymbarieae.codon.fas
+User tree file name: CpRP.Cymbarieae.labeled.tre
+Type of analysis: ModelFinder + tree reconstruction
+Random seed number: 686134
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Please also cite the following paper(s) for the feature(s) that you used:
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 24 sequences with 2738 codon sites
+Number of constant sites: 978 (= 35.7195% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 978 (= 35.7195% of all sites)
+Number of parsimony informative sites: 1114
+Number of distinct site patterns: 1880
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: MG+F3X4+I+R3
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+MG+F3X4+I+R3     -36684.158   73488.316 +    0.566   73491.050 +    0.577   73843.215 +    0.818
+MG+F3X4+R3       -36689.852   73497.703 -  0.00518   73500.347 -  0.00552   73846.687 +    0.144
+MGK+F3X4+I+R3    -36683.445   73488.890 +    0.425   73491.717 +    0.413   73849.704 -   0.0319
+MGK+F3X4+R3      -36689.022   73498.045 -  0.00437   73500.779 -  0.00445   73852.944 -  0.00631
+MG+F1X4+I+R3     -36737.419   73582.838 - 1.69e-21   73585.051 - 2.23e-21   73902.247 - 1.24e-13
+MG+F1X4+R3       -36741.475   73588.950 - 7.95e-23   73591.083 - 1.09e-22   73902.445 - 1.12e-13
+MGK+F1X4+I+R3    -36737.520   73585.041 - 5.61e-22   73587.337 - 7.12e-22   73910.365 - 2.14e-15
+MGK+F1X4+R3      -36741.478   73590.957 - 2.91e-23   73593.170 - 3.85e-23   73910.366 - 2.14e-15
+GY+F1X4+I+R3     -36778.046   73666.093 - 1.41e-39   73668.390 - 1.79e-39   73991.417 - 5.38e-33
+GY+F1X4+R3       -36787.360   73682.720 - 3.45e-43   73684.933 - 4.57e-43   74002.129 - 2.54e-35
+GY+F3X4+I+R3     -36831.667   73785.333 -  1.8e-65   73788.160 - 1.76e-65   74146.147 - 1.35e-66
+GY+F3X4+R3       -36838.751   73797.502 - 4.11e-68   73800.236 - 4.19e-68   74152.401 - 5.94e-68
+GY+F3X4+I+R4     -36830.774   73787.547 - 5.96e-66   73790.563 - 5.28e-66   74160.191 - 1.21e-69
+GY+F3X4+G4       -36870.352   73854.703 - 1.56e-80   73857.170 - 1.82e-80   74191.857 - 1.61e-76
+GY+F+I+R3        -36655.094   73534.187 - 6.19e-11   73543.830 -    2e-12   74196.665 - 1.45e-77
+GY+F3X4+I+G4     -36870.174   73856.348 - 6.85e-81   73858.902 - 7.64e-81   74199.417 - 3.67e-78
+GY+F+R3          -36661.160   73544.321 -  3.9e-13   73553.789 - 1.37e-14   74200.884 - 1.76e-78
+GY+F3X4+R2       -36898.029   73912.058 - 5.47e-93   73914.613 -  6.1e-93   74255.127 - 2.93e-90
+GY+F3X4+R4       -36901.409   73926.818 - 3.41e-96   73929.739 - 3.17e-96   74293.547 - 1.33e-98
+GY+F3X4+I+R2     -36918.148   73954.297 - 3.68e-102   73956.940 - 3.93e-102   74303.281 - 1.02e-100
+GY+F3X4+I        -37152.358   74418.716 - 5.23e-203   74421.183 - 6.1e-203   74755.870 - 5.39e-199
+GY+F3X4          -37684.403   75480.806 -        0   75483.187 -        0   75812.045 -        0
+KOSI07+F+R3      -38694.025   77606.051 -        0   77615.176 -        0   78250.784 -        0
+KOSI07+F+I+R3    -38692.541   77605.082 -        0   77614.378 -        0   78255.730 -        0
+KOSI07+F3X4+R3   -38916.304   77948.609 -        0   77951.163 -        0   78291.678 -        0
+KOSI07+F3X4+I+R3  -38912.431   77942.863 -        0   77945.506 -        0   78291.847 -        0
+SCHN05+F+I+R3    -38721.048   77662.097 -        0   77671.393 -        0   78312.745 -        0
+SCHN05+F+R3      -38733.539   77685.079 -        0   77694.203 -        0   78329.812 -        0
+KOSI07+F1X4+R3   -38963.722   78031.444 -        0   78033.497 -        0   78339.023 -        0
+KOSI07+F1X4+I+R3  -38961.372   78028.744 -        0   78030.877 -        0   78342.238 -        0
+SCHN05+F3X4+I+R3  -38969.400   78056.800 -        0   78059.444 -        0   78405.784 -        0
+SCHN05+F3X4+R3   -38976.466   78068.932 -        0   78071.486 -        0   78412.001 -        0
+SCHN05+F1X4+I+R3  -39099.049   78304.099 -        0   78306.231 -        0   78617.593 -        0
+SCHN05+F1X4+R3   -39107.005   78318.009 -        0   78320.062 -        0   78625.589 -        0
+KOSI07+FU+I+R3   -39594.286   79288.572 -        0   79290.470 -        0   79584.321 -        0
+KOSI07+FU+R3     -39598.979   79295.957 -        0   79297.780 -        0   79585.791 -        0
+SCHN05+FU+I+R3   -40197.271   80494.542 -        0   80496.440 -        0   80790.291 -        0
+SCHN05+FU+R3     -40206.844   80511.687 -        0   80513.510 -        0   80801.522 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: MG+F3X4+I+R3
+
+Nonsynonymous/synonymous ratio (omega): 0.3934
+Transition/transversion ratio (kappa): 2.5441
+Model of rate heterogeneity: Invar+FreeRate with 3 categories
+Proportion of invariable sites: 0.1578
+Site proportion and rates:  (0.5676,0.6417) (0.2641,2.1409) (0.0105,6.6931)
+
+ Category  Relative_rate  Proportion
+  0         0              0.1578
+  1         0.6417         0.5676
+  2         2.1409         0.2641
+  3         6.6931         0.0105
+
+USER TREE
+---------
+
+Log-likelihood of the tree: -36683.4032 (s.e. 488.1113)
+Unconstrained log-likelihood (without tree): -19001.4178
+Number of free parameters (#branches + #model parameters): 60
+Akaike information criterion (AIC) score: 73486.8063
+Corrected Akaike information criterion (AICc) score: 73489.5407
+Bayesian information criterion (BIC) score: 73841.7053
+
+Total tree length (sum of branch lengths): 1.9463
+Sum of internal branch lengths: 0.5978 (30.7134% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aeginetia_indica' is drawn at root
+
+NOTE: Branch lengths are interpreted as number of nucleotide substitutions per codon site!
+      Rescale them by 1/3 if you want to have #nt substitutions per nt site
+
++---------------------------------------------------Aeginetia_indica
+| (Node2)
+|  +--Alectra_sessiliflora
++--| (Node1)
+|  +--Melasma_physalodes
+|
+|           +--------------------------------------Aphyllon_fasciculatum
+|      +----| (Node3)
+|      |    +--------------------------------------Orobanche_crenata
++------| (Node20)
+       |        +--Brandisia_swinglei
+       |     +--| (Node5)
+       |     |  |       +-----------Euphrasia_regelii
+       |     |  +-------| (Node4)
+       |     |          +--------Lathraea_squamaria
+       |  +--| (Node8)
+       |  |  |   +----Castilleja_paramensis
+       |  |  +---| (Node7)
+       |  |      |       +----Pedicularis_longiflora
+       |  |      +-------| (Node6)
+       |  |              +------Pedicularis_muscicola
+       +--| (Node9)
+          |                                             +---Cymbaria_daurica
+          |                        +--------------------| (Node10)
+          |                        |                    +-----Cymbaria_mongolica
+          |       +----------------| (Node11)
+          |       |                +------------------Monochasma_Sheareri
+          |  +----| (Cymbarieae)
+          |  |    |           +------Schwalbea_americana
+          |  |    +-----------| (Node12)
+          |  |                +----------Siphonostegia_chinensis
+          +--| (Node13)
+             |        +----------Erythranthe_lutea
+             |     +--| (Node19)
+             |     |  |   +--Paulownia_catalpifolia
+             |     |  +---| (Node18)
+             |     |      +--Paulownia_elongata
+             |  +--| (Orobanchaceae)
+             |  |  |          +--Rehmannia_elata
+             |  |  |       +**| (Node15)
+             |  |  |       |  +--Rehmannia_glutinosa
+             |  |  |    +--| (Node16)
+             |  |  |    |  +--Rehmannia_henryi
+             |  |  +----| (Node17)
+             |  |       +------Triaenophora_shennongjiaensis
+             +--| (Node14)
+                +-------Lindenbergia_philippensis
+
+Tree in newick format:
+
+(Aeginetia_indica:0.2691435296,(Alectra_sessiliflora:0.0125667655,Melasma_physalodes:0.0141802404)Node1:0.0152158835,((Aphyllon_fasciculatum:0.2047706374,Orobanche_crenata:0.2051206053)Node3:0.0298660178,(((Brandisia_swinglei:0.0150889707,(Euphrasia_regelii:0.0658631456,Lathraea_squamaria:0.0510995233)Node4:0.0430979873)Node5:0.0014278957,(Castilleja_paramensis:0.0287692915,(Pedicularis_longiflora:0.0258255784,Pedicularis_muscicola:0.0388673073)Node6:0.0422461582)Node7:0.0226500775)Node8:0.0077948329,((((Cymbaria_daurica:0.0227000649,Cymbaria_mongolica:0.0313420036)Node10:0.1082185592,Monochasma_Sheareri:0.0993495255)Node11:0.0898932996,(Schwalbea_americana:0.0373673306,Siphonostegia_chinensis:0.0578918924)Node12:0.0642007060)Cymbarieae:0.0299211431,(((Erythranthe_lutea:0.0593555719,(Paulownia_catalpifolia:0.0025838724,Paulownia_elongata:0.0032730185)Node18:0.0234595543)Node19:0.0051814451,(((Rehmannia_elata:0.0084790708,Rehmannia_glutinosa:0.0026379808)Node15:0.0003307013,Rehmannia_henryi:0.0122218480)Node16:0.0118143122,Triaenophora_shennongjiaensis:0.0373212985)Node17:0.0275997575)Orobanchaceae:0.0197732005,Lindenbergia_philippensis:0.0427108625)Node14:0.0055515328)Node13:0.0027416553)Node9:0.0066003472)Node20:0.0401912801)Node2;
+
+ALISIM COMMAND
+--------------
+Currently, we only support exporting AliSim commands automatically from the analysis for common models of DNA, Protein, Binary, and Morphological data. To simulate data from other models (mixture, lie-markov, etc), please refer to the User Manual of AliSim. Thanks!
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec 16 22:57:45 2026
+Total CPU time used: 1293.8 seconds (0h:21m:33s)
+Total wall-clock time used: 414.577 seconds (0h:6m:54s)
+

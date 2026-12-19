@@ -1,0 +1,58 @@
+# =====================================================================
+# bppml (Bio++ 3) - NON-STATIONARY model, two amino-acid frequency vectors
+#   model1 = root/background vector: all non-relaxed branches AND the root
+#   model2 = relaxed-clade vector:   relaxed clade + its stem branch
+# Exchangeabilities fixed (from ModelFinder); frequencies, branch lengths
+# and gamma shape estimated. Topology fixed.
+# Run:  bppml param=bppml_nonstat.bpp
+# =====================================================================
+
+DATA = CpRP.Silene
+RES  = res_nonstat
+
+alphabet = Protein
+
+input.data1 = alignment(file=$(DATA).cds.translated.fasta, format=Fasta, sites_to_use=all, max_gap_allowed=100%, max_unresolved_allowed=100%)
+
+# Rooted tree with explicit Bio++ node IDs (ND tags):
+#   ids 0:2 = relaxed clade ('silene_fast' node = id 0, i.e. its stem branch, + S. conica, S. noctiflora)
+#   ids 3:7 = background branches (S. vulgaris, S. latifolia, Agrostemma);  id 8 = root (no branch)
+input.tree1 = user(file=$(DATA).ids.nhx, format=NHX)
+
+# ---------------------------------------------------------------------
+# Models: same exchangeabilities, separate Full (19-parameter) frequency vectors.
+# Matrix: JTT (ModelFinder best by BIC: JTT+F+G4) = JTT92 in Bio++
+# model1 = root/background vector; model2 = relaxed-clade vector
+model1 = JTT92+F(frequencies=Full, initFreqs=observed, data=1)
+model2 = JTT92+F(frequencies=Full, initFreqs=observed, data=1)
+
+# ---------------------------------------------------------------------
+
+# Gamma shape start value = ModelFinder alpha (0.7987); re-estimated
+rate_distribution1 = Gamma(n=4, alpha=0.7987)
+
+# No root_freq given -> the root takes the equilibrium frequencies of the FIRST
+# model (model1), i.e. the root/background vector, as the reviewer describes
+# ("fitted clade and root amino acid frequencies").
+process1 = NonHomogeneous(model1=1, model1.nodes_id=3:7, model2=2, model2.nodes_id=0:2, tree=1, rate=1)
+
+phylo1 = Single(process=1, data=1)
+result = phylo1
+
+# ---------------------------------------------------------------------
+optimization = FullD(derivatives=Newton)
+optimization.reparametrization = no
+optimization.final = none
+optimization.topology = no
+optimization.ignore_parameters =
+optimization.max_number_f_eval = 100000
+optimization.tolerance = 0.000001
+optimization.verbose = 2
+optimization.message_handler = $(RES)/messages.txt
+optimization.profiler = $(RES)/profile.txt
+optimization.backup.file = $(RES)/params.bup
+
+output.tree.file = $(RES)/$(DATA).nonstat.nhx
+output.tree.format = NHX
+output.infos = $(RES)/$(DATA).nonstat.infos
+output.estimates = $(RES)/$(DATA).nonstat.params.bpp

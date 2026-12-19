@@ -1,0 +1,150 @@
+IQ-TREE version 3.0.1 for MacOS ARM 64-bit built Jul  9 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ls-bio-limingcais-2023-Macbook-Pro.local (SSE4.2, 36 GB RAM)
+Command: iqtree3 -s CpRP.Geranium.cds.fas -st CODON11 -te CpRP.Geranium.labeled.tre -asr --prefix CpRP.Geraniaceae.codon -nt 4
+Seed:    101706 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Dec 16 23:04:12 2026
+Kernel:  SSE2 - 4 threads (12 CPU cores detected)
+
+Reading alignment file CpRP.Geranium.cds.fas ... Fasta format detected
+Reading fasta file: done in 0.00407004 secs using 84.18% CPU
+Alignment most likely contains DNA/RNA sequences
+Converting to codon sequences with genetic code 11 ...
+Constructing alignment: done in 0.00242615 secs using 63.72% CPU
+Alignment has 32 sequences with 2535 columns, 2148 distinct patterns
+1707 parsimony-informative, 351 singleton sites, 477 constant sites
+                    Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 8.08239e-05 secs using 294.5% CPU
+   1  A_thaliana            1.54%    passed     84.17%
+   2  C_macrophylla         1.14%    passed    100.00%
+   3  C_sinensis            6.31%    passed     95.42%
+   4  E_cheilantifolium     1.18%    passed     99.94%
+   5  E_chrysanthum         1.70%    failed      0.00%
+   6  E_grandis             1.50%    passed     65.07%
+   7  E_gruinum             1.70%    failed      0.00%
+   8  E_texanum             1.42%    passed     82.30%
+   9  E_tirfolium           2.76%    passed     99.95%
+  10  F_sonchifolia         1.46%    passed     79.49%
+  11  G_incanum             2.01%    passed     99.99%
+  12  G_maderense           3.35%    passed     99.85%
+  13  G_phaeum              2.33%    passed     98.03%
+  14  G_raimondii           1.46%    passed     99.47%
+  15  H_bilobata            1.54%    passed    100.00%
+  16  M_emarginata          1.78%    passed     90.69%
+  17  M_marlothii           1.81%    passed     98.28%
+  18  M_villosus            1.42%    passed     95.51%
+  19  P_australe            0.71%    passed    100.00%
+  20  P_citronellum         0.63%    passed    100.00%
+  21  P_cotyledonis         0.83%    passed    100.00%
+  22  P_dichondriofolium    0.79%    passed    100.00%
+  23  P_echinatum           0.63%    passed    100.00%
+  24  P_extipulatum         0.63%    passed    100.00%
+  25  P_fulgidum            0.63%    passed    100.00%
+  26  P_hortorum            0.87%    passed    100.00%
+  27  P_incrassatum         0.63%    passed    100.00%
+  28  P_myrrhifolium        0.63%    passed    100.00%
+  29  P_nanum               0.63%    passed    100.00%
+  30  P_tetragonum          0.55%    passed    100.00%
+  31  P_transvaalense       4.34%    passed    100.00%
+  32  V_vinifera            1.54%    passed     76.42%
+****  TOTAL                 1.58%  2 sequences failed composition chi2 test (p-value<5%; df=60)
+
+Reading input tree file CpRP.Geranium.labeled.tre ... rooted tree
+Perform fast likelihood tree search using GY+F3X4+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Time for fast ML tree search: 16.806 seconds
+
+NOTE: ModelFinder requires 330 MB RAM!
+ModelFinder will test up to 330 codon models (sample size: 2535 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GY+F3X4       53106.875    72  106357.750   106362.020   106778.082
+  2  GY+F3X4+I     52590.364    73  105326.728   105331.118   105752.898
+  3  GY+F3X4+G4    51792.437    73  103730.873   103735.263   104157.043
+  4  GY+F3X4+I+G4  51792.286    74  103732.572   103737.084   104164.580
+  5  GY+F3X4+R2    51854.293    74  103856.585   103861.097   104288.593
+  6  GY+F3X4+R3    51706.090    76  103564.181   103568.942   104007.865
+  7  GY+F3X4+R4    51701.775    78  103559.550   103564.568   104014.910
+ 14  GY+F3X4+I+R2  51779.495    75  103708.991   103713.627   104146.837
+ 15  GY+F3X4+I+R3  51697.202    77  103548.404   103553.292   103997.926
+ 16  GY+F3X4+I+R4  51694.880    79  103547.759   103552.908   104008.957
+ 28  GY+F1X4+R3    51455.451    70  103050.902   103054.936   103459.559
+ 37  GY+F1X4+I+R3  51445.170    71  103032.341   103036.492   103446.835
+ 50  GY+F+R3       51491.402    127 103236.804   103250.311   103978.224
+ 59  GY+F+I+R3     51482.938    128 103221.876   103235.602   103969.133
+ 72  MGK+F3X4+R3   51489.177    76  103130.353   103135.115   103574.037
+ 81  MGK+F3X4+I+R3 51488.418    77  103130.836   103135.725   103580.358
+ 94  MGK+F1X4+R3   51423.273    70  102986.546   102990.580   103395.203
+103  MGK+F1X4+I+R3 51421.902    71  102985.804   102989.955   103400.299
+116  MG+F3X4+R3    51489.878    75  103129.756   103134.392   103567.602
+125  MG+F3X4+I+R3  51489.097    76  103130.195   103134.956   103573.879
+138  MG+F1X4+R3    51423.238    69  102984.477   102988.395   103387.295
+147  MG+F1X4+I+R3  51421.815    70  102983.629   102987.663   103392.286
+160  KOSI07+F3X4+R3 54869.488    74  109886.977   109891.489   110318.985
+169  KOSI07+F3X4+I+R3 54862.798    75  109875.597   109880.233   110313.443
+182  KOSI07+F1X4+R3 54719.415    68  109574.829   109578.634   109971.810
+191  KOSI07+F1X4+I+R3 54712.120    69  109562.240   109566.159   109965.058
+204  KOSI07+F+R3   54616.797    125 109483.593   109496.669   110213.337
+213  KOSI07+F+I+R3 54606.203    126 109464.405   109477.696   110199.987
+226  KOSI07+FU+R3  55026.463    65  110182.927   110186.402   110562.394
+235  KOSI07+FU+I+R3 55025.970    66  110183.939   110187.523   110569.244
+248  SCHN05+F3X4+R3 55102.695    74  110353.390   110357.903   110785.399
+257  SCHN05+F3X4+I+R3 55093.908    75  110337.817   110342.453   110775.663
+270  SCHN05+F1X4+R3 55073.479    68  110282.957   110286.763   110679.938
+279  SCHN05+F1X4+I+R3 55062.510    69  110263.019   110266.938   110665.838
+292  SCHN05+F+R3   54841.555    125 109933.110   109946.186   110662.854
+301  SCHN05+F+I+R3 54828.453    126 109908.907   109922.197   110644.488
+314  SCHN05+FU+R3  55957.162    65  112044.325   112047.800   112423.791
+323  SCHN05+FU+I+R3 55954.030    66  112040.060   112043.644   112425.365
+Akaike Information Criterion:           MG+F1X4+I+R3
+Corrected Akaike Information Criterion: MG+F1X4+I+R3
+Bayesian Information Criterion:         MG+F1X4+R3
+Best-fit model: MG+F1X4+R3 chosen according to BIC
+
+All model information printed to CpRP.Geraniaceae.codon.model.gz
+CPU time for ModelFinder: 1287.359 seconds (0h:21m:27s)
+Wall-clock time for ModelFinder: 412.169 seconds (0h:6m:52s)
+
+NOTE: 99 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -51505.807
+2. Current log-likelihood: -51428.439
+3. Current log-likelihood: -51425.169
+4. Current log-likelihood: -51424.209
+5. Current log-likelihood: -51423.790
+6. Current log-likelihood: -51423.555
+7. Current log-likelihood: -51423.408
+8. Current log-likelihood: -51423.301
+9. Current log-likelihood: -51423.222
+10. Current log-likelihood: -51423.169
+11. Current log-likelihood: -51423.127
+12. Current log-likelihood: -51423.092
+13. Current log-likelihood: -51423.067
+14. Current log-likelihood: -51423.048
+15. Current log-likelihood: -51423.035
+16. Current log-likelihood: -51423.023
+Optimal log-likelihood: -51423.012
+Nonsynonymous/synonymous ratio (omega): 0.444
+Transition/transversion ratio (kappa): 1.814
+Site proportion and rates:  (0.431,0.287) (0.468,1.156) (0.100,3.334)
+Parameters optimization took 16 rounds (40.796 sec)
+Wrote distance file to... 
+BEST SCORE FOUND : -51423.012
+Ancestral state probabilities printed to CpRP.Geraniaceae.codon.state
+Total tree length: 3.518
+
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 1416.681 sec (0h:23m:36s)
+Total wall-clock time used: 454.735 sec (0h:7m:34s)
+
+Analysis results written to: 
+  IQ-TREE report:                CpRP.Geraniaceae.codon.iqtree
+  Maximum-likelihood tree:       CpRP.Geraniaceae.codon.treefile
+  Ancestral state:               CpRP.Geraniaceae.codon.state
+  Screen log file:               CpRP.Geraniaceae.codon.log
+
+Date and Time: Wed Dec 16 23:11:46 2026

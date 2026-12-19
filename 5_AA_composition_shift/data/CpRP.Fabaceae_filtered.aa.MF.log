@@ -1,0 +1,97 @@
+IQ-TREE version 3.0.1 for MacOS ARM 64-bit built Jul  9 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ls-bio-limingcais-2023-Macbook-Pro.local (SSE4.2, 36 GB RAM)
+Command: iqtree3 -s CpRP.Fabaceae_filtered.aa.fasta -st AA -te CpRP.Fabaceae_filtered.labeled.tre -m MF -mset LG,WAG,JTT,Dayhoff,cpREV,Q.plant,Q.pfam,JTTDCMut,VT -mrate G -cmax 4 -keep-ident -nt 4 -pre CpRP.Fabaceae_filtered.aa.MF
+Seed:    317022 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Dec 18 18:04:56 2026
+Kernel:  SSE2 - 4 threads (12 CPU cores detected)
+
+Reading alignment file CpRP.Fabaceae_filtered.aa.fasta ... Fasta format detected
+Reading fasta file: done in 0.00101614 secs using 72.63% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.00170493 secs using 51.73% CPU
+Alignment has 18 sequences with 2023 columns, 573 distinct patterns
+271 parsimony-informative, 319 singleton sites, 1433 constant sites
+                                   Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 5.91278e-05 secs using 67.65% CPU
+   1  Ateleia_glazioveana_RB01             0.00%    passed    100.00%
+   2  Trischidium_molle_MG21               0.00%    passed    100.00%
+   3  Amburana_cearensis_RB14              0.00%    passed    100.00%
+   4  Myrospermum_sousanum_MYSM            0.00%    passed    100.00%
+   5  Myroxylon_balsamum_RB29              0.00%    passed    100.00%
+   6  Dipteryx_alata_RB24                  0.00%    passed    100.00%
+   7  Parkinsonia_aculeata_TX04            0.00%    passed    100.00%
+   8  Clitoria_mariana_TX13                0.00%    passed    100.00%
+   9  Periandra_mediterranea_MG02          0.00%    passed    100.00%
+  10  Dahlstedtia_pinnata_RB25             0.00%    passed    100.00%
+  11  Trifolium_pratense_CAVS              0.00%    passed    100.00%
+  12  Dipogon_lignosus_TX08                0.00%    passed    100.00%
+  13  Macroptilium_cf._erythroloma_MG08    0.00%    passed    100.00%
+  14  Phaseolus_acutifolius_PHAS           0.00%    passed    100.00%
+  15  Myrocarpus_frondosus_RB51            0.00%    passed    100.00%
+  16  Erythrina_herbacea_ERHA              0.00%    passed    100.00%
+  17  Platycyamus_regnellii_RB33           0.00%    passed    100.00%
+  18  Coursetia_rostrata_BA02              0.00%    passed    100.00%
+****  TOTAL                                0.00%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+
+Reading input tree file CpRP.Fabaceae_filtered.labeled.tre ... rooted tree
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Time for fast ML tree search: 0.047 seconds
+
+NOTE: ModelFinder requires 6 MB RAM!
+ModelFinder will test up to 18 protein models (sample size: 2023 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  LG+G4         12525.252    34  25118.503    25119.700    25309.323
+  2  LG+F+G4       12386.660    53  24879.320    24882.227    25176.774
+  3  WAG+G4        12564.384    34  25196.769    25197.966    25387.588
+  4  WAG+F+G4      12348.090    53  24802.180    24805.087    25099.634
+  5  JTT+G4        12392.101    34  24852.202    24853.399    25043.022
+  6  JTT+F+G4      12233.031    53  24572.061    24574.968    24869.515
+  7  DAYHOFF+G4    12765.901    34  25599.801    25600.999    25790.621
+  8  DAYHOFF+F+G4  12494.185    53  25094.370    25097.277    25391.824
+  9  CPREV+G4      12362.976    34  24793.952    24795.149    24984.771
+ 10  CPREV+F+G4    12283.360    53  24672.720    24675.627    24970.173
+ 11  Q.PLANT+G4    12361.204    34  24790.409    24791.606    24981.228
+ 12  Q.PLANT+F+G4  12201.357    53  24508.714    24511.621    24806.168
+ 13  Q.PFAM+G4     12557.489    34  25182.978    25184.175    25373.797
+ 14  Q.PFAM+F+G4   12391.991    53  24889.982    24892.889    25187.435
+ 15  JTTDCMUT+G4   12396.071    34  24860.141    24861.339    25050.961
+ 16  JTTDCMUT+F+G4 12234.308    53  24574.616    24577.523    24872.070
+ 17  VT+G4         12549.621    34  25167.243    25168.440    25358.062
+ 18  VT+F+G4       12387.422    53  24880.844    24883.751    25178.298
+Akaike Information Criterion:           Q.PLANT+F+G4
+Corrected Akaike Information Criterion: Q.PLANT+F+G4
+Bayesian Information Criterion:         Q.PLANT+F+G4
+Best-fit model: Q.PLANT+F+G4 chosen according to BIC
+
+All model information printed to CpRP.Fabaceae_filtered.aa.MF.model.gz
+CPU time for ModelFinder: 2.211 seconds (0h:0m:2s)
+Wall-clock time for ModelFinder: 0.798 seconds (0h:0m:0s)
+
+NOTE: 6 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -12201.852
+2. Current log-likelihood: -12201.358
+Optimal log-likelihood: -12201.357
+Gamma shape alpha: 0.385
+Parameters optimization took 2 rounds (0.053 sec)
+Wrote distance file to... 
+BEST SCORE FOUND : -12201.357
+Total tree length: 0.536
+
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 2.368 sec (0h:0m:2s)
+Total wall-clock time used: 0.855 sec (0h:0m:0s)
+
+Analysis results written to: 
+  IQ-TREE report:                CpRP.Fabaceae_filtered.aa.MF.iqtree
+  Tree used for ModelFinder:     CpRP.Fabaceae_filtered.aa.MF.treefile
+  Screen log file:               CpRP.Fabaceae_filtered.aa.MF.log
+
+Date and Time: Fri Dec 18 18:04:57 2026

@@ -1,0 +1,44 @@
+# =====================================================================
+# bppml (Bio++ 3) - STATIONARY model (null for the LRT)
+#   One amino-acid frequency vector for all branches and the root.
+#   Same data, tree, exchangeabilities and rate model as bppml_nonstat.bpp.
+# Run:  bppml param=bppml_stat.bpp
+# =====================================================================
+
+DATA = CpRP.Silene
+RES  = res_stat
+
+alphabet = Protein
+
+input.data1 = alignment(file=$(DATA).cds.translated.fasta, format=Fasta, sites_to_use=all, max_gap_allowed=100%, max_unresolved_allowed=100%)
+input.tree1 = user(file=$(DATA).ids.nhx, format=NHX)
+
+# JTT (ModelFinder best by BIC: JTT+F+G4) = JTT92 in Bio++; same as bppml_nonstat.bpp
+model1 = JTT92+F(frequencies=Full, initFreqs=observed, data=1)
+
+# Gamma shape start value = ModelFinder alpha (0.7987); re-estimated
+rate_distribution1 = Gamma(n=4, alpha=0.7987)
+
+# Homogeneous process without root_freq -> stationary (root = model1 equilibrium)
+process1 = Homogeneous(model=1, tree=1, rate=1)
+
+phylo1 = Single(process=1, data=1)
+result = phylo1
+
+# ---------------------------------------------------------------------
+optimization = FullD(derivatives=Newton)
+optimization.reparametrization = no
+optimization.final = none
+optimization.topology = no
+optimization.ignore_parameters =
+optimization.max_number_f_eval = 100000
+optimization.tolerance = 0.000001
+optimization.verbose = 2
+optimization.message_handler = $(RES)/messages.txt
+optimization.profiler = $(RES)/profile.txt
+optimization.backup.file = $(RES)/params.bup
+
+output.tree.file = $(RES)/$(DATA).stat.nhx
+output.tree.format = NHX
+output.infos = $(RES)/$(DATA).stat.infos
+output.estimates = $(RES)/$(DATA).stat.params.bpp

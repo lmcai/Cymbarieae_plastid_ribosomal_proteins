@@ -1,0 +1,44 @@
+Constraint match at parameter JTT92+F.Full.theta13_2, badValue = -0.158520 ]0; 1[
+!!! Second order derivative is negative for parameter BrLen4_1(0.000448172). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.130546 ]0; +inf[
+!!! Second order derivative is negative for parameter JTT92+F.Full.theta15_2(0.230433). Moving in the other direction.
+!!! Second order derivative is negative for parameter BrLen4_1(1.49658e-05). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -0.968660 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.048130 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.207749 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.220505 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.258507 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.207679 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.247324 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.203514 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.243313 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.203102 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.241541 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.203421 ]0; +inf[
+!!! Function at new point is greater than at current point: 10007.8>10007.7. Applying Felsenstein-Churchill correction: 0
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.218670 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.216147 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.217456 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.214487 ]0; +inf[
+!!! Function at new point is greater than at current point: 10007.6>10007.6. Applying Felsenstein-Churchill correction: 0
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.215595 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.215383 ]0; +inf[
+!!! Second order derivative is negative for parameter BrLen4_1(1e-12). Moving in the other direction.
+Constraint match at parameter BrLen4_1, badValue = -1.215320 ]0; +inf[

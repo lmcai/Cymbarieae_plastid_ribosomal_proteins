@@ -1,0 +1,103 @@
+IQ-TREE version 3.0.1 for MacOS ARM 64-bit built Jul  9 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ls-bio-limingcais-2023-Macbook-Pro.local (SSE4.2, 36 GB RAM)
+Command: iqtree3 -s CpRP.Cymbarieae.translated.fasta -st AA -te CpRP.Cymbarieae.labeled.tre -m MF -mset LG,WAG,JTT,Dayhoff,cpREV,Q.plant,Q.pfam,JTTDCMut,VT -mrate G -cmax 4 -keep-ident -nt 4 -pre CpRP.Cymbarieae.aa.MF
+Seed:    736959 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Dec 18 10:43:22 2026
+Kernel:  SSE2 - 4 threads (12 CPU cores detected)
+
+Reading alignment file CpRP.Cymbarieae.translated.fasta ... Fasta format detected
+Reading fasta file: done in 0.0012219 secs using 77.26% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.0018599 secs using 55.86% CPU
+Alignment has 24 sequences with 2738 columns, 1245 distinct patterns
+671 parsimony-informative, 550 singleton sites, 1517 constant sites
+                               Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 6.29425e-05 secs using 177.9% CPU
+   1  Aeginetia_indica                 7.93%    passed     47.27%
+   2  Alectra_sessiliflora             0.51%    passed    100.00%
+   3  Aphyllon_fasciculatum            4.49%    passed     93.95%
+   4  Brandisia_swinglei               0.40%    passed    100.00%
+   5  Castilleja_paramensis            0.44%    passed    100.00%
+   6  Cymbaria_daurica                 0.77%    passed     99.88%
+   7  Cymbaria_mongolica               1.50%    passed     99.52%
+   8  Monochasma_Sheareri              2.08%    passed     99.91%
+   9  Schwalbea_americana              0.47%    passed    100.00%
+  10  Siphonostegia_chinensis          3.03%    passed     98.64%
+  11  Erythranthe_lutea                0.47%    passed    100.00%
+  12  Euphrasia_regelii                0.73%    passed    100.00%
+  13  Lathraea_squamaria               7.20%    passed    100.00%
+  14  Lindenbergia_philippensis        1.24%    passed    100.00%
+  15  Melasma_physalodes               0.51%    passed    100.00%
+  16  Orobanche_crenata                4.09%    passed     78.39%
+  17  Paulownia_catalpifolia           0.47%    passed    100.00%
+  18  Paulownia_elongata               0.47%    passed    100.00%
+  19  Pedicularis_longiflora           0.37%    passed    100.00%
+  20  Pedicularis_muscicola            0.37%    passed    100.00%
+  21  Rehmannia_elata                  0.29%    passed    100.00%
+  22  Rehmannia_glutinosa              0.33%    passed    100.00%
+  23  Rehmannia_henryi                 1.02%    passed    100.00%
+  24  Triaenophora_shennongjiaensis    0.47%    passed    100.00%
+****  TOTAL                            1.65%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+
+Reading input tree file CpRP.Cymbarieae.labeled.tre ... rooted tree
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Time for fast ML tree search: 0.126 seconds
+
+NOTE: ModelFinder requires 18 MB RAM!
+ModelFinder will test up to 18 protein models (sample size: 2738 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  LG+G4         23474.992    46  47041.984    47043.591    47314.073
+  2  LG+F+G4       23246.233    65  46622.466    46625.677    47006.940
+  3  WAG+G4        23416.810    46  46925.621    46927.228    47197.710
+  4  WAG+F+G4      23074.226    65  46278.451    46281.663    46662.925
+  5  JTT+G4        23125.214    46  46342.428    46344.035    46614.517
+  6  JTT+F+G4      22866.402    65  45862.804    45866.015    46247.278
+  7  DAYHOFF+G4    23825.413    46  47742.826    47744.433    48014.915
+  8  DAYHOFF+F+G4  23415.387    65  46960.773    46963.984    47345.247
+  9  CPREV+G4      23139.870    46  46371.739    46373.346    46643.828
+ 10  CPREV+F+G4    23028.640    65  46187.280    46190.491    46571.754
+ 11  Q.PLANT+G4    23145.194    46  46382.388    46383.994    46654.477
+ 12  Q.PLANT+F+G4  22897.854    65  45925.709    45928.920    46310.182
+ 13  Q.PFAM+G4     23498.164    46  47088.329    47089.935    47360.418
+ 14  Q.PFAM+F+G4   23221.151    65  46572.302    46575.513    46956.776
+ 15  JTTDCMUT+G4   23134.076    46  46360.152    46361.759    46632.242
+ 16  JTTDCMUT+F+G4 22872.594    65  45875.188    45878.399    46259.662
+ 17  VT+G4         23399.637    46  46891.274    46892.881    47163.363
+ 18  VT+F+G4       23125.568    65  46381.136    46384.347    46765.610
+Akaike Information Criterion:           JTT+F+G4
+Corrected Akaike Information Criterion: JTT+F+G4
+Bayesian Information Criterion:         JTT+F+G4
+Best-fit model: JTT+F+G4 chosen according to BIC
+
+All model information printed to CpRP.Cymbarieae.aa.MF.model.gz
+CPU time for ModelFinder: 4.982 seconds (0h:0m:4s)
+Wall-clock time for ModelFinder: 1.668 seconds (0h:0m:1s)
+
+NOTE: 18 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -22866.818
+2. Current log-likelihood: -22866.404
+Optimal log-likelihood: -22866.402
+Gamma shape alpha: 0.574
+Parameters optimization took 2 rounds (0.073 sec)
+Wrote distance file to... 
+BEST SCORE FOUND : -22866.402
+Total tree length: 1.068
+
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 5.203 sec (0h:0m:5s)
+Total wall-clock time used: 1.744 sec (0h:0m:1s)
+
+Analysis results written to: 
+  IQ-TREE report:                CpRP.Cymbarieae.aa.MF.iqtree
+  Tree used for ModelFinder:     CpRP.Cymbarieae.aa.MF.treefile
+  Screen log file:               CpRP.Cymbarieae.aa.MF.log
+
+Date and Time: Fri Dec 18 10:43:24 2026

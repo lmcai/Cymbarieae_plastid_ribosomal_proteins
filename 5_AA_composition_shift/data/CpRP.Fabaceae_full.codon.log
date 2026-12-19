@@ -1,0 +1,155 @@
+IQ-TREE version 3.0.1 for MacOS ARM 64-bit built Jul  9 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ls-bio-limingcais-2023-Macbook-Pro.local (SSE4.2, 36 GB RAM)
+Command: iqtree3 -s CpRP.Fabaceae.cds.fas -st CODON11 -te CpRP.Fabaceae.cds.fas.labeled.tre -asr --prefix CpRP.Fabaceae_full.codon -nt 4
+Seed:    431126 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Dec 18 10:08:17 2026
+Kernel:  SSE2 - 4 threads (12 CPU cores detected)
+
+Reading alignment file CpRP.Fabaceae.cds.fas ... Fasta format detected
+Reading fasta file: done in 0.00590205 secs using 88.16% CPU
+Alignment most likely contains DNA/RNA sequences
+Converting to codon sequences with genetic code 11 ...
+Constructing alignment: done in 0.002424 secs using 61.34% CPU
+Alignment has 47 sequences with 2023 columns, 1377 distinct patterns
+916 parsimony-informative, 432 singleton sites, 675 constant sites
+                                   Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 7.89165e-05 secs using 234.4% CPU
+   1  Acosmium_lentiscifolium_RB03         0.00%    passed    100.00%
+   2  Amburana_cearensis_RB14              0.00%    passed    100.00%
+   3  Andira_humilis_MG14                  0.00%    passed    100.00%
+   4  Ateleia_glazioveana_RB01             0.00%    passed    100.00%
+   5  Baptisia_sp._B23-2                   0.00%    passed    100.00%
+   6  Bowdichia_virgilioides_RB16          0.00%    passed    100.00%
+   7  Camoensia_scandens_RB32              0.00%    passed    100.00%
+   8  Centrolobium_tomentosum_RB34         0.10%    passed    100.00%
+   9  Clitoria_mariana_TX13                0.00%    passed    100.00%
+  10  Coursetia_rostrata_BA02              0.00%    passed    100.00%
+  11  Cyclolobium_brasiliense_RB11         0.00%    passed    100.00%
+  12  Dahlstedtia_pinnata_RB25             0.00%    passed    100.00%
+  13  Dalbergia_nigra_RB26                 0.00%    passed    100.00%
+  14  Dalea_aurea_TX01                     0.00%    passed    100.00%
+  15  Dermatophyllum_secundiflorum_DASM    0.00%    passed    100.00%
+  16  Diplotropis_ferruginea_MG04          0.00%    passed    100.00%
+  17  Dipogon_lignosus_TX08                0.00%    passed    100.00%
+  18  Dipteryx_alata_RB24                  0.00%    passed    100.00%
+  19  Erythrina_herbacea_ERHA              0.00%    passed    100.00%
+  20  Exostyles_venusta_RB08               0.00%    passed    100.00%
+  21  Eysenhardtia_texana_C19-1            0.00%    passed    100.00%
+  22  Harleyodendron_unifoliolatum_BA17    0.00%    passed    100.00%
+  23  Harpalyce_brasiliana_MG11            0.00%    passed    100.00%
+  24  Holocalyx_balansae_RB30              0.00%    passed    100.00%
+  25  Hymenolobium_janeirense_BA06         0.00%    passed    100.00%
+  26  Luetzelburgia_bahiensis_BA04         0.00%    passed    100.00%
+  27  Macroptilium_cf._erythroloma_MG08    0.00%    passed     99.86%
+  28  Myrocarpus_frondosus_RB51            0.00%    passed     99.98%
+  29  Myrospermum_sousanum_MYSM            0.00%    passed    100.00%
+  30  Myroxylon_balsamum_RB29              0.00%    passed    100.00%
+  31  Ormosia_bahiensis_BA05               0.00%    passed    100.00%
+  32  Parkinsonia_aculeata_TX04            0.00%    passed    100.00%
+  33  Periandra_mediterranea_MG02          0.00%    passed    100.00%
+  34  Phaseolus_acutifolius_PHAS           0.00%    passed     99.95%
+  35  Platycyamus_regnellii_RB33           0.00%    passed    100.00%
+  36  Platymiscium_pubescens_RB41          0.00%    passed    100.00%
+  37  Poecilanthe_parviflora_RB09          0.00%    passed    100.00%
+  38  Poiretia_bahiana_BA08                0.00%    passed    100.00%
+  39  Strongylodon_macrobotrys_RB50        0.00%    passed     99.98%
+  40  Stylosanthes_scabra_BA14             0.10%    passed     99.97%
+  41  Sweetia_fruticosa_RB06               0.00%    passed    100.00%
+  42  Tabaroa_caatingicola_BA01            0.00%    passed    100.00%
+  43  Trifolium_pratense_CAVS              0.00%    passed    100.00%
+  44  Trischidium_molle_MG21               0.00%    passed    100.00%
+  45  Vatairea_guianensis_RB37             0.00%    passed    100.00%
+  46  Zollernia_ilicifolia_RB07            0.00%    passed    100.00%
+  47  Zornia_myriadena_BA12                0.00%    passed    100.00%
+****  TOTAL                                0.00%  0 sequences failed composition chi2 test (p-value<5%; df=60)
+
+Reading input tree file CpRP.Fabaceae.cds.fas.labeled.tre ... rooted tree
+Perform fast likelihood tree search using GY+F3X4+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Time for fast ML tree search: 15.249 seconds
+
+NOTE: ModelFinder requires 316 MB RAM!
+ModelFinder will test up to 330 codon models (sample size: 2023 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GY+F3X4       33362.491    102 66928.982    66939.926    67501.440
+  2  GY+F3X4+I     32898.890    103 66003.781    66014.945    66581.852
+  3  GY+F3X4+G4    32558.513    103 65323.025    65334.190    65901.096
+  4  GY+F3X4+I+G4  32558.236    104 65324.473    65335.860    65908.156
+  5  GY+F3X4+R2    32589.249    104 65386.498    65397.885    65970.181
+  6  GY+F3X4+R3    32519.812    106 65251.623    65263.462    65846.531
+  7  GY+F3X4+R4    32518.462    108 65252.924    65265.225    65859.056
+ 14  GY+F3X4+I+R2  32542.160    105 65294.319    65305.931    65883.615
+ 15  GY+F3X4+I+R3  32514.881    107 65243.763    65255.832    65844.283
+ 16  GY+F3X4+I+R4  32513.720    109 65245.439    65257.974    65857.184
+ 28  GY+F1X4+R3    32460.618    100 65121.236    65131.746    65682.470
+ 37  GY+F1X4+I+R3  32457.520    101 65117.040    65127.766    65683.886
+ 50  GY+F+R3       32319.319    157 64952.639    64979.241    65833.776
+ 59  GY+F+I+R3     32315.275    158 64946.549    64973.504    65833.298
+ 72  MGK+F3X4+R3   32388.909    106 64989.818    65001.657    65584.726
+ 81  MGK+F3X4+I+R3 32383.213    107 64980.427    64992.496    65580.947
+ 94  MGK+F1X4+R3   32428.459    100 65056.918    65067.428    65618.151
+103  MGK+F1X4+I+R3 32423.409    101 65048.817    65059.543    65615.663
+116  MG+F3X4+R3    32391.117    105 64992.233    65003.845    65581.529
+125  MG+F3X4+I+R3  32385.418    106 64982.836    64994.675    65577.744
+138  MG+F1X4+R3    32428.465    99  65054.929    65065.226    65610.551
+147  MG+F1X4+I+R3  32423.306    100 65046.611    65057.121    65607.845
+160  KOSI07+F3X4+R3 34497.293    104 69202.586    69213.973    69786.269
+169  KOSI07+F3X4+I+R3 34486.208    105 69182.416    69194.028    69771.712
+182  KOSI07+F1X4+R3 34512.326    98  69220.652    69230.737    69770.661
+191  KOSI07+F1X4+I+R3 34499.320    99  69196.641    69206.937    69752.262
+204  KOSI07+F+R3   34208.578    155 68727.156    68753.059    69597.068
+213  KOSI07+F+I+R3 34198.959    156 68709.917    68736.168    69585.442
+226  KOSI07+FU+R3  35030.629    95  70251.258    70260.724    70784.430
+235  KOSI07+FU+I+R3 35027.345    96  70246.689    70256.359    70785.474
+248  SCHN05+F3X4+R3 34375.248    104 68958.497    68969.884    69542.180
+257  SCHN05+F3X4+I+R3 34364.397    105 68938.793    68950.405    69528.089
+270  SCHN05+F1X4+R3 34484.287    98  69164.575    69174.660    69714.584
+279  SCHN05+F1X4+I+R3 34468.837    99  69135.674    69145.971    69691.296
+292  SCHN05+F+R3   34105.310    155 68520.619    68546.522    69390.532
+301  SCHN05+F+I+R3 34083.652    156 68479.303    68505.554    69354.828
+314  SCHN05+FU+R3  35353.041    95  70896.081    70905.547    71429.253
+323  SCHN05+FU+I+R3 35350.834    96  70893.668    70903.338    71432.452
+Akaike Information Criterion:           GY+F+I+R3
+Corrected Akaike Information Criterion: GY+F+I+R3
+Bayesian Information Criterion:         MG+F3X4+I+R3
+Best-fit model: MG+F3X4+I+R3 chosen according to BIC
+
+All model information printed to CpRP.Fabaceae_full.codon.model.gz
+CPU time for ModelFinder: 1102.890 seconds (0h:18m:22s)
+Wall-clock time for ModelFinder: 361.751 seconds (0h:6m:1s)
+
+NOTE: 94 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -32410.545
+2. Current log-likelihood: -32385.534
+3. Current log-likelihood: -32385.440
+4. Current log-likelihood: -32385.410
+5. Current log-likelihood: -32385.395
+Optimal log-likelihood: -32385.386
+Nonsynonymous/synonymous ratio (omega): 0.235
+Transition/transversion ratio (kappa): 2.832
+Proportion of invariable sites: 0.137
+Site proportion and rates:  (0.528,0.555) (0.307,1.857) (0.029,4.817)
+Parameters optimization took 5 rounds (9.157 sec)
+Wrote distance file to... 
+BEST SCORE FOUND : -32385.386
+Ancestral state probabilities printed to CpRP.Fabaceae_full.codon.state
+Total tree length: 2.156
+
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 1132.883 sec (0h:18m:52s)
+Total wall-clock time used: 372.322 sec (0h:6m:12s)
+
+Analysis results written to: 
+  IQ-TREE report:                CpRP.Fabaceae_full.codon.iqtree
+  Maximum-likelihood tree:       CpRP.Fabaceae_full.codon.treefile
+  Ancestral state:               CpRP.Fabaceae_full.codon.state
+  Screen log file:               CpRP.Fabaceae_full.codon.log
+
+Date and Time: Fri Dec 18 10:14:29 2026

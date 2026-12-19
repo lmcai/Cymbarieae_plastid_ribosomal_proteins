@@ -1,0 +1,21 @@
+# Map-NH: expected number of every amino-acid substitution type (380 directional
+# types, e.g. R->K) at every site on every branch, under the fitted
+# non-stationary model (root/background vector + relaxed-clade vector).
+# Output: one file per type, $(OUT)/sites/$(DATA)_X->Y.count
+#   rows = alignment sites [1..L], columns = Bio++ branch ids (= id of the child node)
+
+alphabet = Protein
+
+input.data1 = alignment(file=CpRP.Silene.cds.translated.fasta, format=Fasta, sites_to_use=all, max_gap_allowed=100%, max_unresolved_allowed=100%)
+
+# fitted tree (branch lengths from bppml); Bio++ 3 appends _1 to output tree names
+input.tree1 = user(file=res_nonstat/CpRP.Silene.nonstat.nhx_1, format=NHX)
+
+# fitted model, frequencies, gamma and process (nodes 0:8 relaxed, 9:45 background)
+param = res_nonstat/CpRP.Silene.nonstat.params.bpp 
+
+map.type = All
+
+output.counts = PerSitePerBranchPerType(file=res_mapnh/CpRP.Silene)
+
+output.tree_with_id.file = res_mapnh/CpRP.Silene.mapnh_ids.nhx

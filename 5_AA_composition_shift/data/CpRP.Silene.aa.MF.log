@@ -1,0 +1,84 @@
+IQ-TREE version 3.0.1 for MacOS ARM 64-bit built Jul  9 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ls-bio-limingcais-2023-Macbook-Pro.local (SSE4.2, 36 GB RAM)
+Command: iqtree3 -s CpRP.Silene.cds.translated.fasta -st AA -te CpRP.Silene.cds.fas.labeled.tre -m MF -mset LG,WAG,JTT,Dayhoff,cpREV,Q.plant,Q.pfam,JTTDCMut,VT -mrate G -cmax 4 -keep-ident -nt 4 -pre CpRP.Silene.aa.MF
+Seed:    816767 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Dec 18 18:07:38 2026
+Kernel:  SSE2 - 4 threads (12 CPU cores detected)
+
+Reading alignment file CpRP.Silene.cds.translated.fasta ... Fasta format detected
+Reading fasta file: done in 0.000241041 secs using 86.29% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.00144506 secs using 45.74% CPU
+Alignment has 5 sequences with 2645 columns, 276 distinct patterns
+30 parsimony-informative, 336 singleton sites, 2279 constant sites
+                    Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 2.81334e-05 secs using 81.75% CPU
+   1  Agrostemma_githago    0.45%    passed    100.00%
+   2  Silene_latifolia      0.00%    passed    100.00%
+   3  Silene_vulgaris       0.11%    passed    100.00%
+   4  Silene_noctiflora     0.00%    passed    100.00%
+   5  Silene_conica         0.38%    passed    100.00%
+****  TOTAL                 0.19%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+
+Reading input tree file CpRP.Silene.cds.fas.labeled.tre ... rooted tree
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Time for fast ML tree search: 0.013 seconds
+
+NOTE: ModelFinder requires 0 MB RAM!
+ModelFinder will test up to 18 protein models (sample size: 2645 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  LG+G4         10237.019    8   20490.039    20490.093    20537.082
+  2  LG+F+G4       10080.137    27  20214.275    20214.853    20373.046
+  3  WAG+G4        10280.626    8   20577.252    20577.306    20624.295
+  4  WAG+F+G4      10048.106    27  20150.211    20150.789    20308.983
+  5  JTT+G4        10210.179    8   20436.359    20436.413    20483.402
+  6  JTT+F+G4      10031.035    27  20116.070    20116.648    20274.841
+  7  DAYHOFF+G4    10375.924    8   20767.848    20767.903    20814.892
+  8  DAYHOFF+F+G4  10089.301    27  20232.602    20233.179    20391.373
+  9  CPREV+G4      10181.449    8   20378.897    20378.952    20425.941
+ 10  CPREV+F+G4    10060.422    27  20174.843    20175.421    20333.615
+ 11  Q.PLANT+G4    10232.242    8   20480.483    20480.538    20527.527
+ 12  Q.PLANT+F+G4  10040.085    27  20134.170    20134.748    20292.942
+ 13  Q.PFAM+G4     10252.304    8   20520.607    20520.662    20567.651
+ 14  Q.PFAM+F+G4   10075.908    27  20205.817    20206.395    20364.588
+ 15  JTTDCMUT+G4   10214.543    8   20445.086    20445.140    20492.129
+ 16  JTTDCMUT+F+G4 10031.974    27  20117.949    20118.526    20276.720
+ 17  VT+G4         10237.952    8   20491.904    20491.959    20538.948
+ 18  VT+F+G4       10059.916    27  20173.832    20174.410    20332.604
+Akaike Information Criterion:           JTT+F+G4
+Corrected Akaike Information Criterion: JTT+F+G4
+Bayesian Information Criterion:         JTT+F+G4
+Best-fit model: JTT+F+G4 chosen according to BIC
+
+All model information printed to CpRP.Silene.aa.MF.model.gz
+CPU time for ModelFinder: 0.291 seconds (0h:0m:0s)
+Wall-clock time for ModelFinder: 0.141 seconds (0h:0m:0s)
+
+NOTE: 0 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -10031.128
+2. Current log-likelihood: -10031.040
+Optimal log-likelihood: -10031.035
+Gamma shape alpha: 0.799
+Parameters optimization took 2 rounds (0.007 sec)
+Wrote distance file to... 
+BEST SCORE FOUND : -10031.035
+Total tree length: 0.163
+
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 0.310 sec (0h:0m:0s)
+Total wall-clock time used: 0.153 sec (0h:0m:0s)
+
+Analysis results written to: 
+  IQ-TREE report:                CpRP.Silene.aa.MF.iqtree
+  Tree used for ModelFinder:     CpRP.Silene.aa.MF.treefile
+  Screen log file:               CpRP.Silene.aa.MF.log
+
+Date and Time: Fri Dec 18 18:07:38 2026

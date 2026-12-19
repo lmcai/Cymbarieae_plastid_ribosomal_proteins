@@ -1,0 +1,186 @@
+IQ-TREE 3.0.1 built Jul  9 2025
+
+Input file name: CpRP.Fabaceae_filtered.aa.fasta
+User tree file name: CpRP.Fabaceae_filtered.labeled.tre
+Type of analysis: ModelFinder + tree reconstruction
+Random seed number: 317022
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Please also cite the following paper(s) for the feature(s) that you used:
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 18 sequences with 2023 amino-acid sites
+Number of constant sites: 1433 (= 70.8354% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 1433 (= 70.8354% of all sites)
+Number of parsimony informative sites: 271
+Number of distinct site patterns: 573
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: Q.PLANT+F+G4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+Q.PLANT+F+G4     -12201.357   24508.714 +        1   24511.621 +        1   24806.168 +        1
+JTT+F+G4         -12233.031   24572.061 - 1.76e-14   24574.968 - 1.76e-14   24869.515 - 1.76e-14
+JTTDCMUT+F+G4    -12234.308   24574.616 - 4.89e-15   24577.523 - 4.89e-15   24872.070 - 4.89e-15
+CPREV+F+G4       -12283.360   24672.720 - 2.44e-36   24675.627 - 2.44e-36   24970.173 - 2.44e-36
+Q.PLANT+G4       -12361.204   24790.409 - 6.77e-62   24791.606 - 1.59e-61   24981.228 - 9.69e-39
+CPREV+G4         -12362.976   24793.952 - 1.15e-62   24795.149 - 2.71e-62   24984.771 - 1.65e-39
+JTT+G4           -12392.101   24852.202 - 2.59e-75   24853.399 - 6.08e-75   25043.022 -  3.7e-52
+JTTDCMUT+G4      -12396.071   24860.141 - 4.88e-77   24861.339 - 1.15e-76   25050.961 - 6.98e-54
+WAG+F+G4         -12348.090   24802.180 - 1.88e-64   24805.087 - 1.88e-64   25099.634 - 1.88e-64
+LG+F+G4          -12386.660   24879.320 - 3.34e-81   24882.227 - 3.34e-81   25176.774 - 3.34e-81
+VT+F+G4          -12387.422   24880.844 - 1.56e-81   24883.751 - 1.56e-81   25178.298 - 1.56e-81
+Q.PFAM+F+G4      -12391.991   24889.982 - 1.62e-83   24892.889 - 1.62e-83   25187.435 - 1.62e-83
+LG+G4            -12525.252   25118.503 - 3.85e-133   25119.700 - 9.06e-133   25309.323 - 5.51e-110
+VT+G4            -12549.621   25167.243 - 1.01e-143   25168.440 - 2.36e-143   25358.062 - 1.44e-120
+Q.PFAM+G4        -12557.489   25182.978 - 3.85e-147   25184.175 - 9.05e-147   25373.797 - 5.51e-124
+WAG+G4           -12564.384   25196.769 - 3.9e-150   25197.966 - 9.16e-150   25387.588 - 5.57e-127
+DAYHOFF+F+G4     -12494.185   25094.370 - 6.71e-128   25097.277 - 6.71e-128   25391.824 - 6.71e-128
+DAYHOFF+G4       -12765.901   25599.801 - 1.18e-237   25600.999 - 2.78e-237   25790.621 - 1.69e-214
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.PLANT+F+G4
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0595
+  pi(R) = 0.1090
+  pi(N) = 0.0475
+  pi(D) = 0.0309
+  pi(C) = 0.0132
+  pi(Q) = 0.0411
+  pi(E) = 0.0419
+  pi(G) = 0.0726
+  pi(H) = 0.0248
+  pi(I) = 0.0994
+  pi(L) = 0.0802
+  pi(K) = 0.0819
+  pi(M) = 0.0257
+  pi(F) = 0.0271
+  pi(P) = 0.0406
+  pi(S) = 0.0567
+  pi(T) = 0.0552
+  pi(W) = 0.0091
+  pi(Y) = 0.0311
+  pi(V) = 0.0525
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.3852
+
+ Category  Relative_rate  Proportion
+  1         0.0146         0.2500
+  2         0.1706         0.2500
+  3         0.7147         0.2500
+  4         3.1000         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+TREE USED FOR ModelFinder
+-------------------------
+
+Log-likelihood of the tree: -12201.3571 (s.e. 239.9123)
+Unconstrained log-likelihood (without tree): -9008.4003
+Number of free parameters (#branches + #model parameters): 53
+Akaike information criterion (AIC) score: 24508.7142
+Corrected Akaike information criterion (AICc) score: 24511.6212
+Bayesian information criterion (BIC) score: 24806.1680
+
+Total tree length (sum of branch lengths): 0.5364
+Sum of internal branch lengths: 0.1309 (24.4133% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Ateleia_glazioveana_RB01' is drawn at root
+
++--Ateleia_glazioveana_RB01
+| (node1)
++--Trischidium_molle_MG21
+|
+|                      +----------Amburana_cearensis_RB14
+|                  +---| (node14)
+|                  |   |  +--Myrospermum_sousanum_MYSM
+|                  |   +--| (node13)
+|                  |      +--Myroxylon_balsamum_RB29
+|               +--| (node15)
+|               |  +-----------------------------------Dipteryx_alata_RB24
+|            +--| (papilionoideae)
+|            |  +--------------Parkinsonia_aculeata_TX04
++------------| (node12)
+             |               +----------------Clitoria_mariana_TX13
+             |            +--| (node2)
+             |            |  +-----------Periandra_mediterranea_MG02
+             |       +----| (node10)
+             |       |    |     +------------Dahlstedtia_pinnata_RB25
+             |       |    |  +--| (node3)
+             |       |    |  |  +----------------------Trifolium_pratense_CAVS
+             |       |    +--| (node9)
+             |       |       |                      +--Dipogon_lignosus_TX08
+             |       |       |            +---------| (node5)
+             |       |       |            |         |  +--Macroptilium_cf._erythroloma_MG08
+             |       |       |            |         +--| (node4)
+             |       |       |            |            +--Phaseolus_acutifolius_PHAS
+             |       |       |         +--| (node6)
+             |       |       |         |  +------------------Myrocarpus_frondosus_RB51
+             |       |       |  +------| (node7)
+             |       |       |  |      +--------------Erythrina_herbacea_ERHA
+             |       |       +--| (node8)
+             |       |          +-----Platycyamus_regnellii_RB33
+             +-------| (node11)
+                     +-----------Coursetia_rostrata_BA02
+
+Tree in newick format:
+
+(Ateleia_glazioveana_RB01:0.0075519527,Trischidium_molle_MG21:0.0068163227,((((Amburana_cearensis_RB14:0.0228943727,(Myrospermum_sousanum_MYSM:0.0042225072,Myroxylon_balsamum_RB29:0.0067542963)node13:0.0022910495)node14:0.0082079630,Dipteryx_alata_RB24:0.0722629459)node15:0.0009916818,Parkinsonia_aculeata_TX04:0.0300447672)papilionoideae:0.0013156150,(((Clitoria_mariana_TX13:0.0339150886,Periandra_mediterranea_MG02:0.0245891032)node2:0.0054136642,((Dahlstedtia_pinnata_RB25:0.0276014344,Trifolium_pratense_CAVS:0.0456104115)node3:0.0078241208,((((Dipogon_lignosus_TX08:0.0042219029,(Macroptilium_cf._erythroloma_MG08:0.0061728237,Phaseolus_acutifolius_PHAS:0.0069613790)node4:0.0039765457)node5:0.0208131476,Myrocarpus_frondosus_RB51:0.0382816550)node6:0.0066304031,Erythrina_herbacea_ERHA:0.0303854160)node7:0.0155161055,Platycyamus_regnellii_RB33:0.0127057590)node8:0.0030822549)node9:0.0013233272)node10:0.0109603522,Coursetia_rostrata_BA02:0.0244301482)node11:0.0169077470)node12:0.0256910245)node1;
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t CpRP.Fabaceae_filtered.aa.MF.treefile -m "Q.PLANT+F+G4{0.385171}" --length 2023
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s CpRP.Fabaceae_filtered.aa.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s CpRP.Fabaceae_filtered.aa.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec 18 18:04:57 2026
+Total CPU time used: 2.36806 seconds (0h:0m:2s)
+Total wall-clock time used: 0.863766 seconds (0h:0m:0s)
+

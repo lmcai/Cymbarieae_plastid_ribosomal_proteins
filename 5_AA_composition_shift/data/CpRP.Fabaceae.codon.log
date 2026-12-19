@@ -1,0 +1,155 @@
+IQ-TREE version 3.0.1 for MacOS ARM 64-bit built Jul  9 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ls-bio-limingcais-2023-Macbook-Pro.local (SSE4.2, 36 GB RAM)
+Command: iqtree3 -s CpRP.Fabaceae_filtered.cds.fas -st CODON11 -te CpRP.Fabaceae_filtered.labeled.tre -asr --prefix CpRP.Fabaceae.codon -nt 4
+Seed:    524761 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Dec 16 22:59:53 2026
+Kernel:  SSE2 - 4 threads (12 CPU cores detected)
+
+Reading alignment file CpRP.Fabaceae_filtered.cds.fas ... Fasta format detected
+Reading fasta file: done in 0.00291204 secs using 70.67% CPU
+Alignment most likely contains DNA/RNA sequences
+Converting to codon sequences with genetic code 11 ...
+Constructing alignment: done in 0.00173903 secs using 57.85% CPU
+Alignment has 18 sequences with 2023 columns, 1098 distinct patterns
+577 parsimony-informative, 501 singleton sites, 945 constant sites
+                                   Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 4.91142e-05 secs using 201.6% CPU
+   1  Ateleia_glazioveana_RB01             0.00%    passed    100.00%
+   2  Trischidium_molle_MG21               0.00%    passed    100.00%
+   3  Amburana_cearensis_RB14              0.00%    passed    100.00%
+   4  Myrospermum_sousanum_MYSM            0.00%    passed    100.00%
+   5  Myroxylon_balsamum_RB29              0.00%    passed    100.00%
+   6  Dipteryx_alata_RB24                  0.00%    passed    100.00%
+   7  Parkinsonia_aculeata_TX04            0.00%    passed    100.00%
+   8  Clitoria_mariana_TX13                0.00%    passed    100.00%
+   9  Periandra_mediterranea_MG02          0.00%    passed    100.00%
+  10  Dahlstedtia_pinnata_RB25             0.00%    passed    100.00%
+  11  Trifolium_pratense_CAVS              0.00%    passed    100.00%
+  12  Dipogon_lignosus_TX08                0.00%    passed    100.00%
+  13  Macroptilium_cf._erythroloma_MG08    0.00%    passed    100.00%
+  14  Phaseolus_acutifolius_PHAS           0.00%    passed    100.00%
+  15  Myrocarpus_frondosus_RB51            0.00%    passed    100.00%
+  16  Erythrina_herbacea_ERHA              0.00%    passed    100.00%
+  17  Platycyamus_regnellii_RB33           0.00%    passed    100.00%
+  18  Coursetia_rostrata_BA02              0.00%    passed    100.00%
+****  TOTAL                                0.00%  0 sequences failed composition chi2 test (p-value<5%; df=60)
+
+Reading input tree file CpRP.Fabaceae_filtered.labeled.tre ... rooted tree
+Perform fast likelihood tree search using GY+F3X4+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Time for fast ML tree search: 6.588 seconds
+
+NOTE: ModelFinder requires 97 MB RAM!
+ModelFinder will test up to 330 codon models (sample size: 2023 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GY+F3X4       21239.941    44  42567.882    42569.884    42814.825
+  2  GY+F3X4+I     21020.756    45  42131.513    42133.607    42384.068
+  3  GY+F3X4+G4    20948.017    45  41986.034    41988.128    42238.589
+  4  GY+F3X4+I+G4  20947.922    46  41987.845    41990.033    42246.012
+  5  GY+F3X4+R2    20952.780    46  41997.560    41999.749    42255.728
+  6  GY+F3X4+R3    20934.389    48  41964.777    41967.160    42234.169
+  7  GY+F3X4+R4    20934.176    50  41968.353    41970.939    42248.970
+ 14  GY+F3X4+I+R2  20936.355    47  41966.711    41968.995    42230.491
+ 15  GY+F3X4+I+R3  20935.148    49  41968.296    41970.780    42243.301
+ 25  GY+F1X4+G4    20962.231    39  42002.461    42004.035    42221.342
+ 28  GY+F1X4+R3    20950.696    42  41985.391    41987.216    42221.110
+ 36  GY+F1X4+I+R2  20951.617    41  41985.234    41986.973    42215.340
+ 47  GY+F+G4       20773.687    96  41739.374    41749.044    42278.159
+ 50  GY+F+R3       20759.933    99  41717.866    41728.162    42273.487
+ 58  GY+F+I+R2     20762.063    98  41720.126    41730.211    42270.135
+ 69  MGK+F3X4+G4   20827.795    45  41745.591    41747.685    41998.146
+ 72  MGK+F3X4+R3   20818.820    48  41733.640    41736.023    42003.033
+ 80  MGK+F3X4+I+R2 20819.154    47  41732.307    41734.592    41996.087
+ 91  MGK+F1X4+G4   20904.422    39  41886.845    41888.418    42105.726
+ 94  MGK+F1X4+R3   20896.647    42  41877.294    41879.118    42113.012
+102  MGK+F1X4+I+R2 20896.578    41  41875.156    41876.894    42105.261
+113  MG+F3X4+G4    20828.157    44  41744.313    41746.315    41991.256
+116  MG+F3X4+R3    20820.090    47  41734.180    41736.464    41997.960
+124  MG+F3X4+I+R2  20820.422    46  41732.844    41735.032    41991.011
+135  MG+F1X4+G4    20904.421    38  41884.843    41886.337    42098.111
+138  MG+F1X4+R3    20896.599    41  41875.198    41876.936    42105.304
+146  MG+F1X4+I+R2  20896.548    40  41873.095    41874.750    42097.589
+157  KOSI07+F3X4+G4 22009.772    43  44105.544    44107.456    44346.874
+160  KOSI07+F3X4+R3 21986.121    46  44064.243    44066.431    44322.410
+168  KOSI07+F3X4+I+R2 21992.273    45  44074.546    44076.640    44327.101
+179  KOSI07+F1X4+G4 22068.256    37  44210.512    44211.928    44418.168
+182  KOSI07+F1X4+R3 22050.350    40  44180.700    44182.355    44405.193
+190  KOSI07+F1X4+I+R2 22055.462    39  44188.923    44190.497    44407.804
+201  KOSI07+F+G4   21786.966    94  43761.931    43771.195    44289.491
+204  KOSI07+F+R3   21767.990    97  43729.981    43739.857    44274.377
+212  KOSI07+F+I+R2 21775.301    96  43742.603    43752.272    44281.387
+223  KOSI07+FU+G4  22523.090    34  45114.180    45115.377    45305.000
+226  KOSI07+FU+R3  22510.457    37  45094.915    45096.331    45302.571
+234  KOSI07+FU+I+R2 22509.922    36  45091.844    45093.186    45293.888
+245  SCHN05+F3X4+G4 21946.125    43  43978.251    43980.163    44219.581
+248  SCHN05+F3X4+R3 21921.531    46  43935.062    43937.250    44193.229
+256  SCHN05+F3X4+I+R2 21927.377    45  43944.753    43946.848    44197.309
+267  SCHN05+F1X4+G4 22048.879    37  44171.758    44173.175    44379.415
+270  SCHN05+F1X4+R3 22032.491    40  44144.983    44146.638    44369.476
+278  SCHN05+F1X4+I+R2 22037.532    39  44153.064    44154.637    44371.945
+289  SCHN05+F+G4   21732.831    94  43653.662    43662.925    44181.221
+292  SCHN05+F+R3   21715.046    97  43624.093    43633.969    44168.489
+300  SCHN05+F+I+R2 21722.767    96  43637.534    43647.203    44176.318
+311  SCHN05+FU+G4  22773.801    34  45615.603    45616.800    45806.422
+314  SCHN05+FU+R3  22751.152    37  45576.303    45577.720    45783.960
+322  SCHN05+FU+I+R2 22750.876    36  45573.752    45575.093    45775.796
+Akaike Information Criterion:           GY+F+R3
+Corrected Akaike Information Criterion: GY+F+R3
+Bayesian Information Criterion:         MG+F3X4+I+R2
+Best-fit model: MG+F3X4+I+R2 chosen according to BIC
+
+All model information printed to CpRP.Fabaceae.codon.model.gz
+CPU time for ModelFinder: 355.459 seconds (0h:5m:55s)
+Wall-clock time for ModelFinder: 117.950 seconds (0h:1m:57s)
+
+NOTE: 19 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -20844.050
+2. Current log-likelihood: -20821.944
+3. Current log-likelihood: -20821.750
+4. Current log-likelihood: -20821.704
+5. Current log-likelihood: -20821.662
+6. Current log-likelihood: -20821.623
+7. Current log-likelihood: -20821.587
+8. Current log-likelihood: -20821.554
+9. Current log-likelihood: -20821.523
+10. Current log-likelihood: -20821.495
+11. Current log-likelihood: -20821.469
+12. Current log-likelihood: -20821.446
+13. Current log-likelihood: -20821.424
+14. Current log-likelihood: -20821.404
+15. Current log-likelihood: -20821.385
+16. Current log-likelihood: -20821.368
+17. Current log-likelihood: -20821.353
+18. Current log-likelihood: -20821.339
+19. Current log-likelihood: -20821.326
+20. Current log-likelihood: -20821.314
+21. Current log-likelihood: -20821.304
+Optimal log-likelihood: -20821.294
+Nonsynonymous/synonymous ratio (omega): 0.254
+Transition/transversion ratio (kappa): 2.831
+Proportion of invariable sites: 0.211
+Site proportion and rates:  (0.679,0.957) (0.110,3.192)
+Parameters optimization took 21 rounds (7.788 sec)
+Wrote distance file to... 
+BEST SCORE FOUND : -20821.294
+Ancestral state probabilities printed to CpRP.Fabaceae.codon.state
+Total tree length: 1.176
+
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 379.480 sec (0h:6m:19s)
+Total wall-clock time used: 126.418 sec (0h:2m:6s)
+
+Analysis results written to: 
+  IQ-TREE report:                CpRP.Fabaceae.codon.iqtree
+  Maximum-likelihood tree:       CpRP.Fabaceae.codon.treefile
+  Ancestral state:               CpRP.Fabaceae.codon.state
+  Screen log file:               CpRP.Fabaceae.codon.log
+
+Date and Time: Wed Dec 16 23:01:59 2026

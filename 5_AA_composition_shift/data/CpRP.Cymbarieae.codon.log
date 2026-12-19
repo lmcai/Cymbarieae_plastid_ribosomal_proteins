@@ -1,0 +1,161 @@
+IQ-TREE version 3.0.1 for MacOS ARM 64-bit built Jul  9 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ls-bio-limingcais-2023-Macbook-Pro.local (SSE4.2, 36 GB RAM)
+Command: iqtree3 -s CpRP.Cymbarieae.codon.fas -st CODON11 -te CpRP.Cymbarieae.labeled.tre -asr --prefix CpRP.Cymbarieae.codon -nt 4
+Seed:    686134 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Dec 16 22:50:50 2026
+Kernel:  SSE2 - 4 threads (12 CPU cores detected)
+
+Reading alignment file CpRP.Cymbarieae.codon.fas ... Fasta format detected
+Reading fasta file: done in 0.00393796 secs using 88.55% CPU
+Alignment most likely contains DNA/RNA sequences
+Converting to codon sequences with genetic code 11 ...
+WARNING: Sequence Monochasma_Sheareri has ambiguous character ANT at site 4921
+WARNING: Sequence Monochasma_Sheareri has ambiguous character NCT at site 4945
+WARNING: Sequence Orobanche_crenata has ambiguous character ANG at site 5686
+WARNING: Sequence Aphyllon_fasciculatum has ambiguous character NCT at site 6247
+WARNING: Sequence Cymbaria_daurica has ambiguous character AAN at site 6250
+WARNING: Sequence Pedicularis_muscicola has ambiguous character GNC at site 6304
+WARNING: Sequence Cymbaria_daurica has ambiguous character NGG at site 6616
+WARNING: Sequence Brandisia_swinglei has ambiguous character NCC at site 7207
+WARNING: Sequence Cymbaria_daurica has ambiguous character ANG at site 7420
+WARNING: Sequence Cymbaria_mongolica has ambiguous character ANG at site 7420
+WARNING: Sequence Cymbaria_daurica has ambiguous character NTT at site 7807
+WARNING: Sequence Cymbaria_mongolica has ambiguous character NTT at site 7807
+Constructing alignment: done in 0.00266314 secs using 57.38% CPU
+Alignment has 24 sequences with 2738 columns, 1880 distinct patterns
+1114 parsimony-informative, 646 singleton sites, 978 constant sites
+                               Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 8.10623e-05 secs using 261.5% CPU
+   1  Aeginetia_indica                 7.93%    passed     62.84%
+   2  Alectra_sessiliflora             0.51%    passed    100.00%
+   3  Aphyllon_fasciculatum            4.53%    passed     32.11%
+   4  Brandisia_swinglei               0.44%    passed    100.00%
+   5  Castilleja_paramensis            0.44%    passed    100.00%
+   6  Cymbaria_daurica                 0.91%    passed    100.00%
+   7  Cymbaria_mongolica               1.57%    passed    100.00%
+   8  Monochasma_Sheareri              2.15%    passed    100.00%
+   9  Schwalbea_americana              0.47%    passed    100.00%
+  10  Siphonostegia_chinensis          3.03%    passed     99.98%
+  11  Erythranthe_lutea                0.47%    passed    100.00%
+  12  Euphrasia_regelii                0.73%    passed    100.00%
+  13  Lathraea_squamaria               7.20%    passed    100.00%
+  14  Lindenbergia_philippensis        1.24%    passed    100.00%
+  15  Melasma_physalodes               0.51%    passed    100.00%
+  16  Orobanche_crenata                4.13%    passed     44.54%
+  17  Paulownia_catalpifolia           0.47%    passed    100.00%
+  18  Paulownia_elongata               0.47%    passed    100.00%
+  19  Pedicularis_longiflora           0.37%    passed    100.00%
+  20  Pedicularis_muscicola            0.40%    passed    100.00%
+  21  Rehmannia_elata                  0.29%    passed    100.00%
+  22  Rehmannia_glutinosa              0.33%    passed    100.00%
+  23  Rehmannia_henryi                 1.02%    passed    100.00%
+  24  Triaenophora_shennongjiaensis    0.47%    passed    100.00%
+****  TOTAL                            1.67%  0 sequences failed composition chi2 test (p-value<5%; df=60)
+
+NOTE: Restoring information from model checkpoint file CpRP.Cymbarieae.codon.model.gz
+Reading input tree file CpRP.Cymbarieae.labeled.tre ... rooted tree
+Perform fast likelihood tree search using GY+F3X4+I+G model...
+CHECKPOINT: Tree restored, LogL: -38474.345
+NOTE: ModelFinder requires 217 MB RAM!
+ModelFinder will test up to 330 codon models (sample size: 2738 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GY+F3X4       37684.403    56  75480.806    75483.187    75812.045
+  2  GY+F3X4+I     37152.358    57  74418.716    74421.183    74755.870
+  3  GY+F3X4+G4    36870.352    57  73854.703    73857.170    74191.857
+  4  GY+F3X4+I+G4  36870.174    58  73856.348    73858.902    74199.417
+  5  GY+F3X4+R2    36898.029    58  73912.058    73914.613    74255.127
+  6  GY+F3X4+R3    36838.751    60  73797.502    73800.236    74152.401
++R4 reinitialized from +R3 with factor 0.500
++R4 reinitialized from +R3 with factor 0.250
++R4 reinitialized from +R3 with factor 0.125
++R4 reinitialized from +R3 with factor 0.062
++R4 reinitialized from +R3 with factor 0.031
+WARNING: Log-likelihood -36901.4 of GY+F3X4+R4 worse than GY+F3X4+R3 -36838.8
+  7  GY+F3X4+R4    36901.409    62  73926.818    73929.739    74293.547
+ 14  GY+F3X4+I+R2  36918.148    59  73954.297    73956.940    74303.281
+ 15  GY+F3X4+I+R3  36831.667    61  73785.333    73788.160    74146.147
+ 16  GY+F3X4+I+R4  36830.774    63  73787.547    73790.563    74160.191
+ 28  GY+F1X4+R3    36787.360    54  73682.720    73684.933    74002.129
+ 37  GY+F1X4+I+R3  36778.046    55  73666.093    73668.390    73991.417
+ 50  GY+F+R3       36661.160    111 73544.321    73553.789    74200.884
+ 59  GY+F+I+R3     36655.094    112 73534.187    73543.830    74196.665
+ 72  MGK+F3X4+R3   36689.022    60  73498.045    73500.779    73852.944
+ 81  MGK+F3X4+I+R3 36683.445    61  73488.890    73491.717    73849.704
+ 94  MGK+F1X4+R3   36741.478    54  73590.957    73593.170    73910.366
+103  MGK+F1X4+I+R3 36737.520    55  73585.041    73587.337    73910.365
+116  MG+F3X4+R3    36689.852    59  73497.703    73500.347    73846.687
+125  MG+F3X4+I+R3  36684.158    60  73488.316    73491.050    73843.215
+138  MG+F1X4+R3    36741.475    53  73588.950    73591.083    73902.445
+147  MG+F1X4+I+R3  36737.419    54  73582.838    73585.052    73902.247
+160  KOSI07+F3X4+R3 38916.304    58  77948.609    77951.163    78291.678
+169  KOSI07+F3X4+I+R3 38912.431    59  77942.863    77945.506    78291.847
+182  KOSI07+F1X4+R3 38963.722    52  78031.444    78033.497    78339.023
+191  KOSI07+F1X4+I+R3 38961.372    53  78028.744    78030.877    78342.238
+204  KOSI07+F+R3   38694.025    109 77606.051    77615.176    78250.784
+213  KOSI07+F+I+R3 38692.541    110 77605.082    77614.378    78255.730
+226  KOSI07+FU+R3  39598.979    49  79295.957    79297.780    79585.791
+235  KOSI07+FU+I+R3 39594.286    50  79288.572    79290.470    79584.321
+248  SCHN05+F3X4+R3 38976.466    58  78068.932    78071.486    78412.001
+257  SCHN05+F3X4+I+R3 38969.400    59  78056.800    78059.444    78405.784
+270  SCHN05+F1X4+R3 39107.005    52  78318.009    78320.062    78625.589
+279  SCHN05+F1X4+I+R3 39099.049    53  78304.099    78306.231    78617.593
+292  SCHN05+F+R3   38733.539    109 77685.079    77694.203    78329.812
+301  SCHN05+F+I+R3 38721.048    110 77662.097    77671.393    78312.745
+314  SCHN05+FU+R3  40206.844    49  80511.687    80513.510    80801.522
+323  SCHN05+FU+I+R3 40197.271    50  80494.542    80496.440    80790.291
+Akaike Information Criterion:           MG+F3X4+I+R3
+Corrected Akaike Information Criterion: MG+F3X4+I+R3
+Bayesian Information Criterion:         MG+F3X4+I+R3
+Best-fit model: MG+F3X4+I+R3 chosen according to BIC
+
+All model information printed to CpRP.Cymbarieae.codon.model.gz
+CPU time for ModelFinder: 1211.231 seconds (0h:20m:11s)
+Wall-clock time for ModelFinder: 387.303 seconds (0h:6m:27s)
+
+NOTE: 65 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -36732.077
+2. Current log-likelihood: -36685.185
+3. Current log-likelihood: -36684.506
+4. Current log-likelihood: -36684.138
+5. Current log-likelihood: -36683.914
+6. Current log-likelihood: -36683.773
+7. Current log-likelihood: -36683.681
+8. Current log-likelihood: -36683.616
+9. Current log-likelihood: -36683.570
+10. Current log-likelihood: -36683.535
+11. Current log-likelihood: -36683.507
+12. Current log-likelihood: -36683.485
+13. Current log-likelihood: -36683.466
+14. Current log-likelihood: -36683.449
+15. Current log-likelihood: -36683.436
+16. Current log-likelihood: -36683.424
+17. Current log-likelihood: -36683.414
+Optimal log-likelihood: -36683.403
+Nonsynonymous/synonymous ratio (omega): 0.393
+Transition/transversion ratio (kappa): 2.544
+Proportion of invariable sites: 0.158
+Site proportion and rates:  (0.568,0.642) (0.264,2.141) (0.010,6.693)
+Parameters optimization took 17 rounds (25.938 sec)
+Wrote distance file to... 
+BEST SCORE FOUND : -36683.403
+Ancestral state probabilities printed to CpRP.Cymbarieae.codon.state
+Total tree length: 1.946
+
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 1293.801 sec (0h:21m:33s)
+Total wall-clock time used: 414.574 sec (0h:6m:54s)
+
+Analysis results written to: 
+  IQ-TREE report:                CpRP.Cymbarieae.codon.iqtree
+  Maximum-likelihood tree:       CpRP.Cymbarieae.codon.treefile
+  Ancestral state:               CpRP.Cymbarieae.codon.state
+  Screen log file:               CpRP.Cymbarieae.codon.log
+
+Date and Time: Wed Dec 16 22:57:45 2026

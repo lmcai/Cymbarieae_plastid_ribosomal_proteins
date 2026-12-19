@@ -1,0 +1,190 @@
+IQ-TREE 3.0.1 built Jul  9 2025
+
+Input file name: CpRP.Fabaceae_filtered.cds.fas
+User tree file name: CpRP.Fabaceae_filtered.labeled.tre
+Type of analysis: ModelFinder + tree reconstruction
+Random seed number: 524761
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Please also cite the following paper(s) for the feature(s) that you used:
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 18 sequences with 2023 codon sites
+Number of constant sites: 945 (= 46.7128% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 945 (= 46.7128% of all sites)
+Number of parsimony informative sites: 577
+Number of distinct site patterns: 1098
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: MG+F3X4+I+R2
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+MG+F3X4+I+R2     -20820.422   41732.844 - 0.000422   41735.032 -    0.022   41991.011 +    0.494
+MG+F3X4+G4       -20828.157   41744.313 - 1.36e-06   41746.315 - 7.79e-05   41991.256 +    0.437
+MGK+F3X4+I+R2    -20819.154   41732.307 - 0.000552   41734.592 -   0.0274   41996.087 -    0.039
+MG+F3X4+R3       -20820.090   41734.180 - 0.000216   41736.464 -   0.0107   41997.960 -   0.0153
+MGK+F3X4+G4      -20827.795   41745.591 -  7.2e-07   41747.685 - 3.93e-05   41998.146 -   0.0139
+MGK+F3X4+R3      -20818.820   41733.640 - 0.000283   41736.023 -   0.0134   42003.033 -  0.00121
+MG+F1X4+I+R2     -20896.548   41873.095 - 1.48e-34   41874.750 - 1.01e-32   42097.589 - 3.55e-24
+MG+F1X4+G4       -20904.421   41884.843 - 4.16e-37   41886.337 - 3.07e-35   42098.111 - 2.73e-24
+MGK+F1X4+I+R2    -20896.578   41875.156 - 5.28e-35   41876.894 - 3.44e-33   42105.261 - 7.66e-26
+MG+F1X4+R3       -20896.599   41875.198 - 5.17e-35   41876.936 - 3.37e-33   42105.304 -  7.5e-26
+MGK+F1X4+G4      -20904.422   41886.845 - 1.53e-37   41888.418 - 1.08e-35   42105.726 - 6.07e-26
+MGK+F1X4+R3      -20896.647   41877.294 - 1.81e-35   41879.118 - 1.13e-33   42113.012 - 1.59e-27
+GY+F1X4+I+R2     -20951.617   41985.234 -  6.6e-59   41986.973 -  4.3e-57   42215.340 - 9.57e-50
+GY+F1X4+R3       -20950.696   41985.391 -  6.1e-59   41987.216 - 3.81e-57   42221.110 - 5.35e-51
+GY+F1X4+G4       -20962.231   42002.461 -  1.2e-62   42004.035 - 8.49e-61   42221.342 - 4.76e-51
+GY+F3X4+I+R2     -20936.355   41966.711 - 6.95e-55   41968.995 - 3.45e-53   42230.491 - 4.91e-53
+GY+F3X4+R3       -20934.389   41964.777 - 1.83e-54   41967.160 - 8.63e-53   42234.169 - 7.81e-54
+GY+F3X4+G4       -20948.017   41986.034 - 4.42e-59   41988.128 - 2.41e-57   42238.589 - 8.56e-55
+GY+F3X4+I+R3     -20935.148   41968.296 - 3.14e-55   41970.780 - 1.41e-53   42243.301 - 8.12e-56
+GY+F3X4+I+G4     -20947.922   41987.845 - 1.79e-59   41990.033 - 9.31e-58   42246.012 - 2.09e-56
+GY+F3X4+R4       -20934.176   41968.353 - 3.06e-55   41970.939 -  1.3e-53   42248.970 - 4.77e-57
+GY+F3X4+R2       -20952.780   41997.560 - 1.39e-61   41999.749 - 7.23e-60   42255.728 - 1.63e-58
+GY+F+I+R2        -20762.063   41720.126 +    0.244   41730.211 +    0.245   42270.135 - 1.21e-61
+GY+F+R3          -20759.933   41717.866 +    0.755   41728.162 +    0.682   42273.487 - 2.26e-62
+GY+F+G4          -20773.687   41739.374 - 1.61e-05   41749.044 - 1.99e-05   42278.159 - 2.19e-63
+GY+F3X4+I        -21020.756   42131.513 - 1.14e-90   42133.607 -  6.2e-89   42384.068 -  2.2e-86
+GY+F3X4          -21239.941   42567.882 - 1.99e-185   42569.884 - 1.14e-183   42814.825 - 6.38e-180
+SCHN05+F+R3      -21715.046   43624.093 -        0   43633.969 -        0   44168.489 -        0
+SCHN05+F+I+R2    -21722.767   43637.534 -        0   43647.203 -        0   44176.318 -        0
+SCHN05+F+G4      -21732.831   43653.662 -        0   43662.925 -        0   44181.221 -        0
+SCHN05+F3X4+R3   -21921.531   43935.062 -        0   43937.250 -        0   44193.229 -        0
+SCHN05+F3X4+I+R2  -21927.377   43944.753 -        0   43946.848 -        0   44197.309 -        0
+SCHN05+F3X4+G4   -21946.125   43978.251 -        0   43980.163 -        0   44219.581 -        0
+KOSI07+F+R3      -21767.990   43729.981 -        0   43739.857 -        0   44274.377 -        0
+KOSI07+F+I+R2    -21775.301   43742.603 -        0   43752.272 -        0   44281.387 -        0
+KOSI07+F+G4      -21786.966   43761.931 -        0   43771.195 -        0   44289.491 -        0
+KOSI07+F3X4+R3   -21986.121   44064.243 -        0   44066.431 -        0   44322.410 -        0
+KOSI07+F3X4+I+R2  -21992.273   44074.546 -        0   44076.640 -        0   44327.101 -        0
+KOSI07+F3X4+G4   -22009.772   44105.544 -        0   44107.456 -        0   44346.874 -        0
+SCHN05+F1X4+R3   -22032.492   44144.983 -        0   44146.638 -        0   44369.476 -        0
+SCHN05+F1X4+I+R2  -22037.532   44153.064 -        0   44154.637 -        0   44371.945 -        0
+SCHN05+F1X4+G4   -22048.879   44171.758 -        0   44173.175 -        0   44379.415 -        0
+KOSI07+F1X4+R3   -22050.350   44180.700 -        0   44182.355 -        0   44405.193 -        0
+KOSI07+F1X4+I+R2  -22055.462   44188.923 -        0   44190.497 -        0   44407.804 -        0
+KOSI07+F1X4+G4   -22068.256   44210.512 -        0   44211.928 -        0   44418.168 -        0
+KOSI07+FU+I+R2   -22509.922   45091.844 -        0   45093.186 -        0   45293.888 -        0
+KOSI07+FU+R3     -22510.457   45094.915 -        0   45096.331 -        0   45302.571 -        0
+KOSI07+FU+G4     -22523.090   45114.180 -        0   45115.377 -        0   45305.000 -        0
+SCHN05+FU+I+R2   -22750.876   45573.752 -        0   45575.093 -        0   45775.796 -        0
+SCHN05+FU+R3     -22751.152   45576.303 -        0   45577.720 -        0   45783.960 -        0
+SCHN05+FU+G4     -22773.801   45615.603 -        0   45616.800 -        0   45806.422 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: MG+F3X4+I+R2
+
+Nonsynonymous/synonymous ratio (omega): 0.2538
+Transition/transversion ratio (kappa): 2.8306
+Model of rate heterogeneity: Invar+FreeRate with 2 categories
+Proportion of invariable sites: 0.2113
+Site proportion and rates:  (0.6788,0.9566) (0.1099,3.1918)
+
+ Category  Relative_rate  Proportion
+  0         0              0.2113
+  1         0.9566         0.6788
+  2         3.1918         0.1099
+
+USER TREE
+---------
+
+Log-likelihood of the tree: -20821.2938 (s.e. 324.2907)
+Unconstrained log-likelihood (without tree): -12258.8393
+Number of free parameters (#branches + #model parameters): 46
+Akaike information criterion (AIC) score: 41734.5876
+Corrected Akaike information criterion (AICc) score: 41736.7759
+Bayesian information criterion (BIC) score: 41992.7551
+
+Total tree length (sum of branch lengths): 1.1759
+Sum of internal branch lengths: 0.2949 (25.0827% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Ateleia_glazioveana_RB01' is drawn at root
+
+NOTE: Branch lengths are interpreted as number of nucleotide substitutions per codon site!
+      Rescale them by 1/3 if you want to have #nt substitutions per nt site
+
++--Ateleia_glazioveana_RB01
+| (node1)
++---Trischidium_molle_MG21
+|
+|                   +------Amburana_cearensis_RB14
+|                +--| (node14)
+|                |  |  +--Myrospermum_sousanum_MYSM
+|                |  +--| (node13)
+|                |     +--Myroxylon_balsamum_RB29
+|             +--| (node15)
+|             |  +---------------------Dipteryx_alata_RB24
+|          +--| (papilionoideae)
+|          |  +---------------Parkinsonia_aculeata_TX04
++----------| (node12)
+           |              +----------------------Clitoria_mariana_TX13
+           |           +--| (node2)
+           |           |  +-------------Periandra_mediterranea_MG02
+           |     +-----| (node10)
+           |     |     |       +----------------Dahlstedtia_pinnata_RB25
+           |     |     |  +----| (node3)
+           |     |     |  |    +------------------Trifolium_pratense_CAVS
+           |     |     +--| (node9)
+           |     |        |                          +--Dipogon_lignosus_TX08
+           |     |        |                +---------| (node5)
+           |     |        |                |         |  +--Macroptilium_cf._erythroloma_MG08
+           |     |        |                |         +--| (node4)
+           |     |        |                |            +----Phaseolus_acutifolius_PHAS
+           |     |        |            +---| (node6)
+           |     |        |            |   +--------------Myrocarpus_frondosus_RB51
+           |     |        |  +---------| (node7)
+           |     |        |  |         +--------------Erythrina_herbacea_ERHA
+           |     |        +--| (node8)
+           |     |           +-------Platycyamus_regnellii_RB33
+           +-----| (node11)
+                 +-----------------Coursetia_rostrata_BA02
+
+Tree in newick format:
+
+(Ateleia_glazioveana_RB01:0.0159281133,Trischidium_molle_MG21:0.0176306294,((((Amburana_cearensis_RB14:0.0333380172,(Myrospermum_sousanum_MYSM:0.0057078650,Myroxylon_balsamum_RB29:0.0164878581)node13:0.0030617208)node14:0.0105381943,Dipteryx_alata_RB24:0.0994255138)node15:0.0018429314,Parkinsonia_aculeata_TX04:0.0704782401)papilionoideae:0.0024571279,(((Clitoria_mariana_TX13:0.1000670481,Periandra_mediterranea_MG02:0.0629612020)node2:0.0171266773,((Dahlstedtia_pinnata_RB25:0.0747857454,Trifolium_pratense_CAVS:0.0839748755)node3:0.0222850736,((((Dipogon_lignosus_TX08:0.0104513060,(Macroptilium_cf._erythroloma_MG08:0.0151293174,Phaseolus_acutifolius_PHAS:0.0221749187)node4:0.0073267647)node5:0.0475564143,Myrocarpus_frondosus_RB51:0.0682247750)node6:0.0197567607,Erythrina_herbacea_ERHA:0.0691540436)node7:0.0443691606,Platycyamus_regnellii_RB33:0.0368162092)node8:0.0083230167)node9:0.0036898283)node10:0.0291976547,Coursetia_rostrata_BA02:0.0781980132)node11:0.0281478088)node12:0.0492623848)node1;
+
+ALISIM COMMAND
+--------------
+Currently, we only support exporting AliSim commands automatically from the analysis for common models of DNA, Protein, Binary, and Morphological data. To simulate data from other models (mixture, lie-markov, etc), please refer to the User Manual of AliSim. Thanks!
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec 16 23:01:59 2026
+Total CPU time used: 379.48 seconds (0h:6m:19s)
+Total wall-clock time used: 126.42 seconds (0h:2m:6s)
+

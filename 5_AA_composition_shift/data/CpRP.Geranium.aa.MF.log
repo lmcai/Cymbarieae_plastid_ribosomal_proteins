@@ -1,0 +1,112 @@
+IQ-TREE version 3.0.1 for MacOS ARM 64-bit built Jul  9 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ls-bio-limingcais-2023-Macbook-Pro.local (SSE4.2, 36 GB RAM)
+Command: iqtree3 -s CpRP.Geranium.aa.fasta -st AA -te CpRP.Geranium.labeled.tre -m MF -mset LG,WAG,JTT,Dayhoff,cpREV,Q.plant,Q.pfam,JTTDCMut,VT -mrate G -cmax 4 -keep-ident -nt 4 -pre CpRP.Geranium.aa.MF
+Seed:    530390 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Dec 18 18:06:25 2026
+Kernel:  SSE2 - 4 threads (12 CPU cores detected)
+
+Reading alignment file CpRP.Geranium.aa.fasta ... Fasta format detected
+Reading fasta file: done in 0.00203395 secs using 79.35% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.00237012 secs using 57.17% CPU
+Alignment has 32 sequences with 2535 columns, 1494 distinct patterns
+1129 parsimony-informative, 298 singleton sites, 1108 constant sites
+                    Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 8.29697e-05 secs using 227.8% CPU
+   1  A_thaliana            1.54%    passed     97.55%
+   2  C_macrophylla         1.14%    passed    100.00%
+   3  C_sinensis            6.31%    passed     82.96%
+   4  E_cheilantifolium     1.18%    passed     99.88%
+   5  E_chrysanthum         1.70%    passed     94.78%
+   6  E_grandis             1.50%    passed     88.29%
+   7  E_gruinum             1.70%    passed     94.79%
+   8  E_texanum             1.42%    passed     99.62%
+   9  E_tirfolium           2.76%    passed     99.98%
+  10  F_sonchifolia         1.46%    passed     58.39%
+  11  G_incanum             2.01%    passed     99.79%
+  12  G_maderense           3.35%    passed     99.93%
+  13  G_phaeum              2.33%    passed     95.44%
+  14  G_raimondii           1.46%    passed     98.10%
+  15  H_bilobata            1.54%    passed     99.84%
+  16  M_emarginata          1.78%    passed     99.71%
+  17  M_marlothii           1.81%    passed     99.76%
+  18  M_villosus            1.42%    passed     81.76%
+  19  P_australe            0.71%    passed    100.00%
+  20  P_citronellum         0.63%    passed     99.94%
+  21  P_cotyledonis         0.83%    passed    100.00%
+  22  P_dichondriofolium    0.79%    passed    100.00%
+  23  P_echinatum           0.63%    passed     99.99%
+  24  P_extipulatum         0.63%    passed    100.00%
+  25  P_fulgidum            0.63%    passed     99.96%
+  26  P_hortorum            0.87%    passed     97.95%
+  27  P_incrassatum         0.63%    passed    100.00%
+  28  P_myrrhifolium        0.63%    passed     99.71%
+  29  P_nanum               0.63%    passed     99.99%
+  30  P_tetragonum          0.55%    passed     98.73%
+  31  P_transvaalense       4.34%    passed     99.71%
+  32  V_vinifera            1.54%    passed     71.07%
+****  TOTAL                 1.58%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+
+Reading input tree file CpRP.Geranium.labeled.tre ... rooted tree
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Time for fast ML tree search: 0.273 seconds
+
+NOTE: ModelFinder requires 29 MB RAM!
+ModelFinder will test up to 18 protein models (sample size: 2535 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  LG+G4         32166.919    62  64457.838    64460.998    64819.791
+  2  LG+F+G4       31971.361    81  64104.721    64110.137    64577.595
+  3  WAG+G4        31961.670    62  64047.339    64050.499    64409.292
+  4  WAG+F+G4      31644.210    81  63450.421    63455.836    63923.295
+  5  JTT+G4        31646.946    62  63417.892    63421.052    63779.845
+  6  JTT+F+G4      31434.811    81  63031.622    63037.037    63504.496
+  7  DAYHOFF+G4    32544.184    62  65212.368    65215.528    65574.321
+  8  DAYHOFF+F+G4  32170.127    81  64502.254    64507.670    64975.128
+  9  CPREV+G4      31685.898    62  63495.795    63498.956    63857.748
+ 10  CPREV+F+G4    31614.270    81  63390.541    63395.956    63863.415
+ 11  Q.PLANT+G4    31710.745    62  63545.490    63548.650    63907.443
+ 12  Q.PLANT+F+G4  31529.283    81  63220.566    63225.981    63693.440
+ 13  Q.PFAM+G4     32139.555    62  64403.111    64406.271    64765.064
+ 14  Q.PFAM+F+G4   31894.082    81  63950.165    63955.580    64423.039
+ 15  JTTDCMUT+G4   31656.565    62  63437.129    63440.290    63799.082
+ 16  JTTDCMUT+F+G4 31444.836    81  63051.673    63057.088    63524.547
+ 17  VT+G4         31989.728    62  64103.456    64106.616    64465.409
+ 18  VT+F+G4       31720.695    81  63603.391    63608.806    64076.265
+Akaike Information Criterion:           JTT+F+G4
+Corrected Akaike Information Criterion: JTT+F+G4
+Bayesian Information Criterion:         JTT+F+G4
+Best-fit model: JTT+F+G4 chosen according to BIC
+
+All model information printed to CpRP.Geranium.aa.MF.model.gz
+CPU time for ModelFinder: 12.660 seconds (0h:0m:12s)
+Wall-clock time for ModelFinder: 4.151 seconds (0h:0m:4s)
+
+NOTE: 29 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -31437.234
+2. Current log-likelihood: -31434.848
+3. Current log-likelihood: -31434.811
+Optimal log-likelihood: -31434.810
+Gamma shape alpha: 0.557
+Parameters optimization took 3 rounds (0.320 sec)
+Wrote distance file to... 
+BEST SCORE FOUND : -31434.810
+Total tree length: 2.091
+
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 13.649 sec (0h:0m:13s)
+Total wall-clock time used: 4.476 sec (0h:0m:4s)
+
+Analysis results written to: 
+  IQ-TREE report:                CpRP.Geranium.aa.MF.iqtree
+  Tree used for ModelFinder:     CpRP.Geranium.aa.MF.treefile
+  Screen log file:               CpRP.Geranium.aa.MF.log
+
+Date and Time: Fri Dec 18 18:06:30 2026

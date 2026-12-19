@@ -1,0 +1,14 @@
+group	direction	arg_codon_class	n_changes	pair	count
+background	K->R	AGR	1	AAA->AGA	4
+background	K->R	AGR	1	AAG->AGG	8
+background	K->R	AGR	2	AAA->AGG	1
+background	R->K	AGR	1	AGA->AAA	46
+background	R->K	AGR	1	AGG->AAG	15
+background	R->K	AGR	2	AGG->AAA	1
+background	R->K	CGN	2	CGA->AAA	4
+background	R->K	CGN	3	CGC->AAA	1
+foreground	K->R	AGR	1	AAA->AGA	4
+foreground	K->R	AGR	1	AAG->AGG	4
+foreground	R->K	AGR	1	AGA->AAA	29
+foreground	R->K	AGR	1	AGG->AAG	7
+foreground	R->K	AGR	2	AGA->AAG	1

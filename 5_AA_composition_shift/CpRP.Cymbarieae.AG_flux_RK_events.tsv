@@ -1,0 +1,126 @@
+group	branch	site	parent_codon	child_codon	direction	arg_codon_class	n_changes	nucleotide_changes	p_parent	p_child
+foreground	Node13->Cymbarieae	200	AGA	AAA	R->K	AGR	1	2:G->A	0.9999	0.9625
+foreground	Node13->Cymbarieae	288	AGA	AAA	R->K	AGR	1	2:G->A	0.9997	0.9287
+foreground	Node13->Cymbarieae	1928	AGA	AAA	R->K	AGR	1	2:G->A	0.9999	0.9617
+foreground	Cymbarieae->Node11	270	AGA	AAA	R->K	AGR	1	2:G->A	0.9956	0.9686
+foreground	Cymbarieae->Node11	1127	AGA	AAA	R->K	AGR	1	2:G->A	0.9937	0.9023
+foreground	Cymbarieae->Node11	1819	AGG	AAG	R->K	AGR	1	2:G->A	0.9953	0.9563
+foreground	Cymbarieae->Node11	1842	AGA	AAA	R->K	AGR	1	2:G->A	0.9956	0.9683
+foreground	Cymbarieae->Node11	2096	AGA	AAA	R->K	AGR	1	2:G->A	0.9956	0.9684
+foreground	Cymbarieae->Node11	2116	AGA	AAA	R->K	AGR	1	2:G->A	0.9936	0.9362
+foreground	Cymbarieae->Node11	2678	AGA	AAA	R->K	AGR	1	2:G->A	0.9872	0.9686
+foreground	Cymbarieae->Node12	1757	AAG	AGG	K->R	AGR	1	2:A->G	0.987	0.9923
+foreground	Cymbarieae->Node12	1791	AGA	AAA	R->K	AGR	1	2:G->A	0.9936	0.9934
+foreground	Cymbarieae->Node12	2607	AGA	AAA	R->K	AGR	1	2:G->A	0.9955	0.9952
+foreground	Node11->Node10	49	AAG	AGG	K->R	AGR	1	2:A->G	0.9284	0.9968
+foreground	Node11->Node10	94	AAA	AGA	K->R	AGR	1	2:A->G	0.9766	0.9986
+foreground	Node11->Node10	346	AGA	AAA	R->K	AGR	1	2:G->A	0.9781	0.9978
+foreground	Node11->Node10	841	AGA	AAA	R->K	AGR	1	2:G->A	0.991	0.9991
+foreground	Node11->Node10	878	AAA	AGA	K->R	AGR	1	2:A->G	0.9827	0.999
+foreground	Node11->Node10	1074	AGG	AAG	R->K	AGR	1	2:G->A	0.9141	0.9973
+foreground	Node11->Node10	1693	AGA	AAA	R->K	AGR	1	2:G->A	0.9747	0.9975
+foreground	Node11->Node10	1698	AGA	AAA	R->K	AGR	1	2:G->A	0.991	0.9991
+foreground	Node11->Node10	1730	AAA	AGA	K->R	AGR	1	2:A->G	0.9874	0.9992
+foreground	Node11->Node10	1905	AGG	AAG	R->K	AGR	1	2:G->A	0.9414	0.9975
+foreground	Node11->Node10	2517	AGA	AAA	R->K	AGR	1	2:G->A	0.9412	0.9975
+foreground	Node11->Node10	2580	AGG	AAG	R->K	AGR	1	2:G->A	0.9676	0.9979
+foreground	Node11->Node10	2670	AGA	AAA	R->K	AGR	1	2:G->A	0.9785	0.9978
+foreground	Node11->Monochasma_Sheareri	890	AGA	AAA	R->K	AGR	1	2:G->A	0.9853	
+foreground	Node11->Monochasma_Sheareri	1686	AAA	AGA	K->R	AGR	1	2:A->G	0.9782	
+foreground	Node11->Monochasma_Sheareri	1687	AGA	AAA	R->K	AGR	1	2:G->A	0.9854	
+foreground	Node12->Schwalbea_americana	238	AGA	AAA	R->K	AGR	1	2:G->A	0.98	
+foreground	Node12->Schwalbea_americana	1054	AGA	AAA	R->K	AGR	1	2:G->A	0.9805	
+foreground	Node12->Schwalbea_americana	1391	AGG	AAG	R->K	AGR	1	2:G->A	0.9843	
+foreground	Node12->Schwalbea_americana	2624	AGA	AAA	R->K	AGR	1	2:G->A	0.9894	
+foreground	Node12->Siphonostegia_chinensis	1086	AGA	AAA	R->K	AGR	1	2:G->A	0.9912	
+foreground	Node12->Siphonostegia_chinensis	1335	AGG	AAG	R->K	AGR	1	2:G->A	0.9892	
+foreground	Node12->Siphonostegia_chinensis	1495	AGA	AAA	R->K	AGR	1	2:G->A	0.9878	
+foreground	Node12->Siphonostegia_chinensis	1632	AGA	AAA	R->K	AGR	1	2:G->A	0.9891	
+foreground	Node12->Siphonostegia_chinensis	1695	AAG	AGG	K->R	AGR	1	2:A->G	0.9265	
+foreground	Node12->Siphonostegia_chinensis	2026	AGA	AAG	R->K	AGR	2	2:G->A;3:A->G	0.9214	
+foreground	Node12->Siphonostegia_chinensis	2175	AAG	AGG	K->R	AGR	1	2:A->G	0.9875	
+foreground	Node10->Cymbaria_daurica	1086	AGA	AAA	R->K	AGR	1	2:G->A	0.9694	
+foreground	Node10->Cymbaria_daurica	2208	AGA	AAA	R->K	AGR	1	2:G->A	0.9786	
+foreground	Node10->Cymbaria_daurica	2281	AGA	AAA	R->K	AGR	1	2:G->A	0.9782	
+foreground	Node10->Cymbaria_mongolica	394	AGA	AAA	R->K	AGR	1	2:G->A	0.9777	
+foreground	Node10->Cymbaria_mongolica	961	AGG	AAG	R->K	AGR	1	2:G->A	0.9787	
+background	Orobanchaceae->Node17	238	AGA	AAA	R->K	AGR	1	2:G->A	0.9992	0.9957
+background	Orobanchaceae->Node17	524	AGA	AAA	R->K	AGR	1	2:G->A	0.9987	0.9947
+background	Orobanchaceae->Node17	2116	AGA	AAA	R->K	AGR	1	2:G->A	0.9989	0.9939
+background	Node14->Node13	394	AAA	AGA	K->R	AGR	1	2:A->G	0.9337	0.9953
+background	Node14->Lindenbergia_philippensis	363	AGG	AAG	R->K	AGR	1	2:G->A	0.9987	
+background	Node14->Lindenbergia_philippensis	926	AGG	AAG	R->K	AGR	1	2:G->A	0.9989	
+background	Node14->Lindenbergia_philippensis	1074	AGG	AAG	R->K	AGR	1	2:G->A	0.9992	
+background	Node14->Lindenbergia_philippensis	1495	AGA	AAA	R->K	AGR	1	2:G->A	0.9992	
+background	Node14->Lindenbergia_philippensis	1618	AGG	AAG	R->K	AGR	1	2:G->A	0.9997	
+background	Node14->Lindenbergia_philippensis	2393	AGA	AAA	R->K	AGR	1	2:G->A	0.9995	
+background	Node17->Node16	1547	AGA	AAA	R->K	AGR	1	2:G->A	0.9717	0.9999
+background	Node17->Triaenophora_shennongjiaensis	346	AGA	AAA	R->K	AGR	1	2:G->A	0.9978	
+background	Node17->Triaenophora_shennongjiaensis	1457	AGG	AAG	R->K	AGR	1	2:G->A	0.9971	
+background	Node17->Triaenophora_shennongjiaensis	1797	AGA	AAA	R->K	AGR	1	2:G->A	0.9978	
+background	Node13->Node9	1458	AGA	AAA	R->K	AGR	1	2:G->A	0.9445	0.9933
+background	Node15->Rehmannia_elata	895	AGG	AAA	R->K	AGR	2	2:G->A;3:G->A	0.997	
+background	Node8->Node7	1341	AAG	AGG	K->R	AGR	1	2:A->G	0.9997	0.9773
+background	Node8->Node7	1572	AAG	AGG	K->R	AGR	1	2:A->G	0.9979	0.9851
+background	Node2->Aeginetia_indica	346	AGA	AAA	R->K	AGR	1	2:G->A	0.9993	
+background	Node2->Aeginetia_indica	374	AGA	AAA	R->K	AGR	1	2:G->A	0.9994	
+background	Node2->Aeginetia_indica	890	AGA	AAA	R->K	AGR	1	2:G->A	0.9996	
+background	Node2->Aeginetia_indica	1002	CGA	AAA	R->K	CGN	2	1:C->A;2:G->A	0.9991	
+background	Node2->Aeginetia_indica	1027	AGA	AAA	R->K	AGR	1	2:G->A	0.9994	
+background	Node2->Aeginetia_indica	1065	AAA	AGA	K->R	AGR	1	2:A->G	0.9996	
+background	Node2->Aeginetia_indica	1074	AGA	AAA	R->K	AGR	1	2:G->A	0.9011	
+background	Node2->Aeginetia_indica	1127	AGA	AAA	R->K	AGR	1	2:G->A	0.9991	
+background	Node2->Aeginetia_indica	1442	AGA	AAA	R->K	AGR	1	2:G->A	0.9979	
+background	Node2->Aeginetia_indica	1654	AGA	AAA	R->K	AGR	1	2:G->A	0.9992	
+background	Node2->Aeginetia_indica	1687	AGA	AAA	R->K	AGR	1	2:G->A	0.9996	
+background	Node2->Aeginetia_indica	1842	AGA	AAA	R->K	AGR	1	2:G->A	0.9994	
+background	Node2->Aeginetia_indica	1921	AGA	AAA	R->K	AGR	1	2:G->A	0.9995	
+background	Node2->Aeginetia_indica	1924	CGC	AAA	R->K	CGN	3	1:C->A;2:G->A;3:C->A	0.9982	
+background	Node2->Aeginetia_indica	2096	AGA	AAA	R->K	AGR	1	2:G->A	0.9994	
+background	Node2->Aeginetia_indica	2568	AAA	AGA	K->R	AGR	1	2:A->G	0.9996	
+background	Node3->Aphyllon_fasciculatum	291	CGA	AAA	R->K	CGN	2	1:C->A;2:G->A	0.9887	
+background	Node3->Aphyllon_fasciculatum	495	AGA	AAA	R->K	AGR	1	2:G->A	0.9966	
+background	Node3->Aphyllon_fasciculatum	926	AGG	AAG	R->K	AGR	1	2:G->A	0.9825	
+background	Node3->Aphyllon_fasciculatum	1069	AGA	AAA	R->K	AGR	1	2:G->A	0.9847	
+background	Node3->Aphyllon_fasciculatum	1341	AAG	AGG	K->R	AGR	1	2:A->G	0.9885	
+background	Node3->Aphyllon_fasciculatum	1547	AGA	AAA	R->K	AGR	1	2:G->A	0.9867	
+background	Node3->Aphyllon_fasciculatum	1632	AGA	AAA	R->K	AGR	1	2:G->A	0.9913	
+background	Node3->Aphyllon_fasciculatum	1651	CGA	AAA	R->K	CGN	2	1:C->A;2:G->A	0.9854	
+background	Node3->Aphyllon_fasciculatum	1654	AGA	AAA	R->K	AGR	1	2:G->A	0.9912	
+background	Node3->Aphyllon_fasciculatum	1757	AAG	AGG	K->R	AGR	1	2:A->G	0.9909	
+background	Node3->Aphyllon_fasciculatum	1797	AGA	AAA	R->K	AGR	1	2:G->A	0.9914	
+background	Node3->Aphyllon_fasciculatum	2136	CGA	AAA	R->K	CGN	2	1:C->A;2:G->A	0.9831	
+background	Node3->Aphyllon_fasciculatum	2144	AGA	AAA	R->K	AGR	1	2:G->A	0.9966	
+background	Node3->Aphyllon_fasciculatum	2671	AGG	AAG	R->K	AGR	1	2:G->A	0.9713	
+background	Node3->Orobanche_crenata	129	AGA	AAA	R->K	AGR	1	2:G->A	0.9966	
+background	Node3->Orobanche_crenata	299	AGA	AAA	R->K	AGR	1	2:G->A	0.9932	
+background	Node3->Orobanche_crenata	394	AGA	AAA	R->K	AGR	1	2:G->A	0.9901	
+background	Node3->Orobanche_crenata	1006	AGA	AAA	R->K	AGR	1	2:G->A	0.9953	
+background	Node3->Orobanche_crenata	1054	AGA	AAA	R->K	AGR	1	2:G->A	0.9888	
+background	Node3->Orobanche_crenata	1082	AAG	AGG	K->R	AGR	1	2:A->G	0.9952	
+background	Node3->Orobanche_crenata	1128	AGA	AAA	R->K	AGR	1	2:G->A	0.9837	
+background	Node3->Orobanche_crenata	1329	AGA	AAA	R->K	AGR	1	2:G->A	0.9729	
+background	Node3->Orobanche_crenata	1335	AGG	AAG	R->K	AGR	1	2:G->A	0.9768	
+background	Node3->Orobanche_crenata	1548	AAA	AGA	K->R	AGR	1	2:A->G	0.9909	
+background	Node3->Orobanche_crenata	1791	AGA	AAA	R->K	AGR	1	2:G->A	0.9951	
+background	Node3->Orobanche_crenata	1842	AGA	AAA	R->K	AGR	1	2:G->A	0.9929	
+background	Node5->Brandisia_swinglei	2670	AGA	AAA	R->K	AGR	1	2:G->A	0.9989	
+background	Node5->Node4	2671	AGG	AAG	R->K	AGR	1	2:G->A	0.9999	0.971
+background	Node7->Node6	394	AGA	AAA	R->K	AGR	1	2:G->A	0.9957	0.9913
+background	Node7->Node6	926	AGG	AAG	R->K	AGR	1	2:G->A	0.9702	0.9873
+background	Node7->Node6	934	AAA	AGG	K->R	AGR	2	2:A->G;3:A->G	0.9813	0.9854
+background	Node7->Node6	1338	AGG	AAG	R->K	AGR	1	2:G->A	0.9885	0.9914
+background	Node7->Node6	2080	AGA	AAA	R->K	AGR	1	2:G->A	0.9952	0.9903
+background	Node7->Node6	2675	AGA	AAA	R->K	AGR	1	2:G->A	0.9954	0.9906
+background	Node1->Alectra_sessiliflora	1547	AGA	AAA	R->K	AGR	1	2:G->A	0.9927	
+background	Node4->Lathraea_squamaria	1074	AGG	AAG	R->K	AGR	1	2:G->A	0.9838	
+background	Node4->Lathraea_squamaria	1618	AGG	AAG	R->K	AGR	1	2:G->A	0.9939	
+background	Node4->Lathraea_squamaria	2096	AGA	AAA	R->K	AGR	1	2:G->A	0.9885	
+background	Node4->Lathraea_squamaria	2393	AGA	AAA	R->K	AGR	1	2:G->A	0.9846	
+background	Node6->Pedicularis_longiflora	416	AGA	AAA	R->K	AGR	1	2:G->A	0.991	
+background	Node6->Pedicularis_longiflora	895	AGG	AAG	R->K	AGR	1	2:G->A	0.982	
+background	Node6->Pedicularis_muscicola	1832	AAG	AGG	K->R	AGR	1	2:A->G	0.9896	
+background	Node6->Pedicularis_muscicola	2324	AAG	AGG	K->R	AGR	1	2:A->G	0.9934	
+background	Node6->Pedicularis_muscicola	2387	AAG	AGG	K->R	AGR	1	2:A->G	0.9964	
+background	Node6->Pedicularis_muscicola	2671	AGG	AAG	R->K	AGR	1	2:G->A	0.9918	
+background	Node6->Pedicularis_muscicola	2716	AGA	AAA	R->K	AGR	1	2:G->A	0.9911	

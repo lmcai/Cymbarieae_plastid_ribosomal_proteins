@@ -1,0 +1,217 @@
+IQ-TREE 3.0.1 built Jul  9 2025
+
+Input file name: CpRP.Geranium.aa.fasta
+User tree file name: CpRP.Geranium.labeled.tre
+Type of analysis: ModelFinder + tree reconstruction
+Random seed number: 530390
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Please also cite the following paper(s) for the feature(s) that you used:
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 32 sequences with 2535 amino-acid sites
+Number of constant sites: 1108 (= 43.7081% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 1108 (= 43.7081% of all sites)
+Number of parsimony informative sites: 1129
+Number of distinct site patterns: 1494
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: JTT+F+G4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+JTT+F+G4         -31434.811   63031.622 +        1   63037.037 +        1   63504.496 +        1
+JTTDCMUT+F+G4    -31444.836   63051.673 - 4.43e-05   63057.088 - 4.43e-05   63524.547 - 4.43e-05
+Q.PLANT+F+G4     -31529.283   63220.566 - 9.36e-42   63225.981 - 9.36e-42   63693.440 - 9.36e-42
+JTT+G4           -31646.946   63417.892 - 1.33e-84   63421.052 - 4.09e-84   63779.845 - 1.62e-60
+JTTDCMUT+G4      -31656.565   63437.129 - 8.81e-89   63440.290 - 2.72e-88   63799.082 - 1.07e-64
+CPREV+G4         -31685.898   63495.795 - 1.61e-101   63498.956 - 4.96e-101   63857.748 - 1.96e-77
+CPREV+F+G4       -31614.270   63390.541 - 1.15e-78   63395.956 - 1.15e-78   63863.415 - 1.15e-78
+Q.PLANT+G4       -31710.745   63545.490 - 2.6e-112   63548.650 - 8.03e-112   63907.443 - 3.17e-88
+WAG+F+G4         -31644.210   63450.421 - 1.15e-91   63455.836 - 1.15e-91   63923.295 - 1.15e-91
+VT+F+G4          -31720.695   63603.391 - 6.95e-125   63608.806 - 6.95e-125   64076.265 - 6.95e-125
+WAG+G4           -31961.670   64047.339 - 2.75e-221   64050.499 - 8.5e-221   64409.292 - 3.36e-197
+Q.PFAM+F+G4      -31894.082   63950.165 - 3.47e-200   63955.580 - 3.47e-200   64423.039 - 3.47e-200
+VT+G4            -31989.728   64103.456 - 1.8e-233   64106.616 - 5.55e-233   64465.409 - 2.19e-209
+LG+F+G4          -31971.361   64104.721 - 9.54e-234   64110.137 - 9.54e-234   64577.595 - 9.54e-234
+Q.PFAM+G4        -32139.555   64403.111 - 1.53e-298   64406.271 - 4.73e-298   64765.064 - 1.87e-274
+LG+G4            -32166.919   64457.838 -   2e-310   64460.998 - 6.18e-310   64819.791 - 2.44e-286
+DAYHOFF+F+G4     -32170.127   64502.254 - 4.53e-320   64507.670 - 4.53e-320   64975.128 - 4.53e-320
+DAYHOFF+G4       -32544.184   65212.368 -        0   65215.528 -        0   65574.321 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+F+G4
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0632
+  pi(R) = 0.1161
+  pi(N) = 0.0433
+  pi(D) = 0.0299
+  pi(C) = 0.0131
+  pi(Q) = 0.0371
+  pi(E) = 0.0390
+  pi(G) = 0.0722
+  pi(H) = 0.0249
+  pi(I) = 0.0863
+  pi(L) = 0.0830
+  pi(K) = 0.0958
+  pi(M) = 0.0218
+  pi(F) = 0.0259
+  pi(P) = 0.0406
+  pi(S) = 0.0605
+  pi(T) = 0.0527
+  pi(W) = 0.0088
+  pi(Y) = 0.0274
+  pi(V) = 0.0583
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.5572
+
+ Category  Relative_rate  Proportion
+  1         0.0444         0.2500
+  2         0.2877         0.2500
+  3         0.8578         0.2500
+  4         2.8101         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+TREE USED FOR ModelFinder
+-------------------------
+
+Log-likelihood of the tree: -31434.8104 (s.e. 545.4328)
+Unconstrained log-likelihood (without tree): -15885.8068
+Number of free parameters (#branches + #model parameters): 81
+Akaike information criterion (AIC) score: 63031.6208
+Corrected Akaike information criterion (AICc) score: 63037.0362
+Bayesian information criterion (BIC) score: 63504.4946
+
+Total tree length (sum of branch lengths): 2.0906
+Sum of internal branch lengths: 1.1397 (54.5138% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'A_thaliana' is drawn at root
+
++-------A_thaliana
+| (node1)
+|                             +--C_macrophylla
+|                          +--| (node10)
+|                          |  |            +--E_cheilantifolium
+|                          |  |     +------| (node3)
+|                          |  |     |      +--E_tirfolium
+|                          |  |  +--| (node6)
+|                          |  |  |  |                      +--E_chrysanthum
+|                          |  |  |  |  +-------------------| (node4)
+|                          |  |  |  |  |                   +--E_gruinum
+|                          |  |  |  +--| (node5)
+|                          |  |  |     +------------E_texanum
+|                          |  +--| (node9)
+|                          |     |        +------G_incanum
+|                          |     |  +-----| (node7)
+|                          |     |  |     +-------G_phaeum
+|                          |     +--| (node8)
+|                          |        +--------G_maderense
+|                      +---| (node29)
+|                      |   |                                 +--M_emarginata
+|                      |   +---------------------------------| (node11)
+|                      |                                     +--M_marlothii
+|                  +---| (node24)
+|                  |   |                         +--P_australe
+|                  |   |                      +--| (node14)
+|                  |   |                      |  |     +**P_dichondriofolium
+|                  |   |                      |  |  +**| (node12)
+|                  |   |                      |  |  |  +--P_incrassatum
+|                  |   |                      |  +--| (node13)
+|                  |   |                      |     +--P_extipulatum
+|                  |   |                   +--| (node15)
+|                  |   |                   |  +--P_cotyledonis
+|                  |   |                +--| (node19)
+|                  |   |                |  |        +--P_citronellum
+|                  |   |                |  |     +--| (node16)
+|                  |   |                |  |     |  +--P_fulgidum
+|                  |   |                |  |  +--| (node17)
+|                  |   |                |  |  |  +--P_nanum
+|                  |   |                |  +--| (node18)
+|                  |   |                |     +--P_echinatum
+|                  |   +----------------| (node23)
+|                  |                    |     +--P_hortorum
+|                  |                    |  +--| (node20)
+|                  |                    |  |  +--P_transvaalense
+|                  |                    +--| (node22)
+|                  |                       |  +--P_myrrhifolium
+|                  |                       +--| (node21)
+|                  |                          +--P_tetragonum
+|        +---------| (Geranium)
+|        |         +-------------H_bilobata
+|     +--| (node26)
+|     |  |  +--F_sonchifolia
+|     |  +--| (node25)
+|     |     +--M_villosus
+|  +--| (eurosids)
+|  |  |  +---E_grandis
+|  |  +--| (node27)
+|  |     +----V_vinifera
++--| (node2)
+|  +------C_sinensis
+|
++---G_raimondii
+
+Tree in newick format:
+
+(A_thaliana:0.0712777964,(((((((C_macrophylla:0.0215952129,(((E_cheilantifolium:0.0103425223,E_tirfolium:0.0284818927)node3:0.0626967587,((E_chrysanthum:0.0306682479,E_gruinum:0.0111357389)node4:0.1636866900,E_texanum:0.1065151286)node5:0.0109441095)node6:0.0160344615,((G_incanum:0.0588093839,G_phaeum:0.0660326171)node7:0.0511466805,G_maderense:0.0804482489)node8:0.0230348455)node9:0.0078393775)node10:0.0302051573,(M_emarginata:0.0257125398,M_marlothii:0.0095281947)node11:0.2790902768)node29:0.0404142507,((((P_australe:0.0021852004,((P_dichondriofolium:0.0000022410,P_incrassatum:0.0039247324)node12:0.0000010164,P_extipulatum:0.0008677768)node13:0.0029756631)node14:0.0022764298,P_cotyledonis:0.0014461283)node15:0.0218411480,(((P_citronellum:0.0065117646,P_fulgidum:0.0030217507)node16:0.0033227206,P_nanum:0.0047289533)node17:0.0008539446,P_echinatum:0.0099473884)node18:0.0236910414)node19:0.0169787370,((P_hortorum:0.0209565818,P_transvaalense:0.0178047748)node20:0.0240438236,(P_myrrhifolium:0.0117328443,P_tetragonum:0.0195403091)node21:0.0219096220)node22:0.0257250853)node23:0.1432099156)node24:0.0371564013,H_bilobata:0.1186821525)Geranium:0.0877312052,(F_sonchifolia:0.0096470665,M_villosus:0.0282492427)node25:0.0220995487)node26:0.0052383373,(E_grandis:0.0347735203,V_vinifera:0.0419876897)node27:0.0025158599)eurosids:0.0043028815,C_sinensis:0.0605102581)node2:0.0086840920,G_raimondii:0.0338525619)node1;
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t CpRP.Geranium.aa.MF.treefile -m "JTT+F+G4{0.557239}" --length 2535
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s CpRP.Geranium.aa.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s CpRP.Geranium.aa.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Dec 18 18:06:30 2026
+Total CPU time used: 13.6494 seconds (0h:0m:13s)
+Total wall-clock time used: 4.48267 seconds (0h:0m:4s)
+

@@ -1,0 +1,136 @@
+IQ-TREE version 3.0.1 for MacOS ARM 64-bit built Jul  9 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ls-bio-limingcais-2023-Macbook-Pro.local (SSE4.2, 36 GB RAM)
+Command: iqtree3 -s CpRP.Silene.cds.fas -st CODON11 -te CpRP.Silene.cds.fas.labeled.tre -asr --prefix CpRP.Silene.codon -nt 4
+Seed:    924761 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Dec 16 23:17:15 2026
+Kernel:  SSE2 - 4 threads (12 CPU cores detected)
+
+Reading alignment file CpRP.Silene.cds.fas ... Fasta format detected
+Reading fasta file: done in 0.00129104 secs using 55.92% CPU
+Alignment most likely contains DNA/RNA sequences
+Converting to codon sequences with genetic code 11 ...
+Constructing alignment: done in 0.00173998 secs using 49.83% CPU
+Alignment has 5 sequences with 2645 columns, 542 distinct patterns
+45 parsimony-informative, 532 singleton sites, 2068 constant sites
+                    Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.81198e-05 secs using 93.82% CPU
+   1  Agrostemma_githago    0.45%    passed    100.00%
+   2  Silene_latifolia      0.00%    passed    100.00%
+   3  Silene_vulgaris       0.11%    passed    100.00%
+   4  Silene_noctiflora     0.00%    passed    100.00%
+   5  Silene_conica         0.38%    passed    100.00%
+****  TOTAL                 0.19%  0 sequences failed composition chi2 test (p-value<5%; df=60)
+
+Reading input tree file CpRP.Silene.cds.fas.labeled.tre ... rooted tree
+Perform fast likelihood tree search using GY+F3X4+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Time for fast ML tree search: 0.952 seconds
+
+NOTE: ModelFinder requires 14 MB RAM!
+ModelFinder will test up to 330 codon models (sample size: 2645 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GY+F3X4       14533.971    18  29103.941    29104.202    29209.789
+  2  GY+F3X4+I     14507.407    19  29052.814    29053.104    29164.542
+  3  GY+F3X4+G4    14508.147    19  29054.295    29054.584    29166.023
+  4  GY+F3X4+I+G4  14508.153    20  29056.305    29056.625    29173.914
+  5  GY+F3X4+R2    14507.646    20  29055.292    29055.612    29172.900
++R3 reinitialized from +R2 with factor 0.500
+  6  GY+F3X4+R3    14507.681    22  29059.363    29059.749    29188.732
+ 14  GY+F3X4+I+R2  14507.752    21  29057.504    29057.856    29180.992
+ 15  GY+F3X4+I+R3  14507.718    23  29061.436    29061.858    29196.686
+ 24  GY+F1X4+I     14576.122    13  29178.243    29178.382    29254.689
+ 25  GY+F1X4+G4    14576.917    13  29179.833    29179.971    29256.279
+ 26  GY+F1X4+I+G4  14576.917    14  29181.833    29181.993    29264.159
+ 27  GY+F1X4+R2    14576.314    14  29180.628    29180.787    29262.954
+ 46  GY+F+I        14313.680    70  28767.359    28771.221    29178.989
+ 47  GY+F+G4       14314.410    70  28768.821    28772.683    29180.451
+ 48  GY+F+I+G4     14314.406    71  28770.811    28774.785    29188.322
+ 49  GY+F+R2       14313.818    71  28769.637    28773.610    29187.147
+ 68  MGK+F3X4+I    14459.579    19  28957.158    28957.448    29068.886
+ 69  MGK+F3X4+G4   14460.634    19  28959.268    28959.557    29070.996
+ 70  MGK+F3X4+I+G4 14460.552    20  28961.103    28961.424    29078.712
+ 71  MGK+F3X4+R2   14460.082    20  28960.164    28960.484    29077.773
+ 90  MGK+F1X4+I    14552.693    13  29131.386    29131.525    29207.832
+ 91  MGK+F1X4+G4   14553.758    13  29133.517    29133.655    29209.962
+ 92  MGK+F1X4+I+G4 14553.687    14  29135.373    29135.533    29217.699
+ 93  MGK+F1X4+R2   14553.065    14  29134.129    29134.289    29216.455
+112  MG+F3X4+I     14459.708    18  28955.416    28955.677    29061.264
+113  MG+F3X4+G4    14460.767    18  28957.535    28957.795    29063.382
+114  MG+F3X4+I+G4  14460.684    19  28959.369    28959.658    29071.097
+115  MG+F3X4+R2    14460.128    19  28958.255    28958.545    29069.983
+134  MG+F1X4+I     14552.693    12  29129.386    29129.505    29199.951
+135  MG+F1X4+G4    14553.758    12  29131.517    29131.635    29202.082
+136  MG+F1X4+I+G4  14553.687    13  29133.373    29133.511    29209.819
+137  MG+F1X4+R2    14553.028    13  29132.056    29132.195    29208.502
+156  KOSI07+F3X4+I 14834.530    17  29703.061    29703.293    29803.028
+157  KOSI07+F3X4+G4 14834.451    17  29702.902    29703.135    29802.869
+158  KOSI07+F3X4+I+G4 14834.423    18  29704.846    29705.107    29810.694
+159  KOSI07+F3X4+R2 14834.583    18  29705.167    29705.427    29811.014
+178  KOSI07+F1X4+I 14919.494    11  29860.988    29861.088    29925.673
+179  KOSI07+F1X4+G4 14919.181    11  29860.362    29860.462    29925.047
+180  KOSI07+F1X4+I+G4 14919.170    12  29862.341    29862.459    29932.906
+181  KOSI07+F1X4+R2 14919.359    12  29862.719    29862.837    29933.284
+200  KOSI07+F+I    14642.220    68  29420.440    29424.083    29820.309
+201  KOSI07+F+G4   14641.878    68  29419.757    29423.399    29819.626
+202  KOSI07+F+I+G4 14641.862    69  29421.723    29425.475    29827.473
+203  KOSI07+F+R2   14642.069    69  29422.138    29425.890    29827.888
+222  KOSI07+FU+I   15341.963    8   30699.926    30699.981    30746.970
+223  KOSI07+FU+G4  15342.008    8   30700.016    30700.070    30747.059
+224  KOSI07+FU+I+G4 15341.977    9   30701.954    30702.022    30754.878
+225  KOSI07+FU+R2  15342.217    9   30702.434    30702.502    30755.358
+244  SCHN05+F3X4+I 14838.405    17  29710.811    29711.044    29810.778
+245  SCHN05+F3X4+G4 14837.826    17  29709.653    29709.886    29809.620
+246  SCHN05+F3X4+I+G4 14837.835    18  29711.671    29711.931    29817.519
+247  SCHN05+F3X4+R2 14838.125    18  29712.249    29712.510    29818.097
+266  SCHN05+F1X4+I 14936.075    11  29894.151    29894.251    29958.836
+267  SCHN05+F1X4+G4 14935.422    11  29892.845    29892.945    29957.529
+268  SCHN05+F1X4+I+G4 14935.435    12  29894.870    29894.989    29965.435
+269  SCHN05+F1X4+R2 14935.777    12  29895.555    29895.673    29966.120
+288  SCHN05+F+I    14647.621    68  29431.242    29434.885    29831.111
+289  SCHN05+F+G4   14646.613    68  29429.226    29432.869    29829.095
+290  SCHN05+F+I+G4 14646.637    69  29431.274    29435.026    29837.024
+291  SCHN05+F+R2   14647.097    69  29432.194    29435.945    29837.943
+310  SCHN05+FU+I   15553.905    8   31123.809    31123.864    31170.853
+311  SCHN05+FU+G4  15553.370    8   31122.741    31122.796    31169.784
+312  SCHN05+FU+I+G4 15553.405    9   31124.810    31124.879    31177.734
+313  SCHN05+FU+R2  15553.760    9   31125.520    31125.589    31178.444
+Akaike Information Criterion:           GY+F+I
+Corrected Akaike Information Criterion: GY+F+I
+Bayesian Information Criterion:         MG+F3X4+I
+Best-fit model: MG+F3X4+I chosen according to BIC
+
+All model information printed to CpRP.Silene.codon.model.gz
+CPU time for ModelFinder: 18.735 seconds (0h:0m:18s)
+Wall-clock time for ModelFinder: 7.418 seconds (0h:0m:7s)
+
+NOTE: 1 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -14466.321
+2. Current log-likelihood: -14459.715
+Optimal log-likelihood: -14459.708
+Nonsynonymous/synonymous ratio (omega): 0.502
+Transition/transversion ratio (kappa): 2.030
+Proportion of invariable sites: 0.386
+Parameters optimization took 2 rounds (0.042 sec)
+Wrote distance file to... 
+BEST SCORE FOUND : -14459.708
+Ancestral state probabilities printed to CpRP.Silene.codon.state
+Total tree length: 0.279
+
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 18.945 sec (0h:0m:18s)
+Total wall-clock time used: 7.611 sec (0h:0m:7s)
+
+Analysis results written to: 
+  IQ-TREE report:                CpRP.Silene.codon.iqtree
+  Maximum-likelihood tree:       CpRP.Silene.codon.treefile
+  Ancestral state:               CpRP.Silene.codon.state
+  Screen log file:               CpRP.Silene.codon.log
+
+Date and Time: Wed Dec 16 23:17:23 2026
