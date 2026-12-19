@@ -50,6 +50,8 @@ iqtree3 -s CpRP.Silene.cds.translated.fasta -st AA \
         -keep-ident -nt 4 -pre CpRP.Silene.aa.MF
 ```
 
+The most useful output is the *.iqtree file, which contains model parameters. This is stored under the `/data`.
+
 2. Fit a non-stationary model in Bio++ bpp
 
 The input include the AA alignment, the species tree (with definition of foreground/background clades), the best subsituion model (name only, no parameters). The control file is `bpp_nonstat.bpp`. We also ran a stationary model to use likelihood ratio test for model comparison. To run the model, type
@@ -57,6 +59,8 @@ The input include the AA alignment, the species tree (with definition of foregro
 bppml param=bppml_nonstat.bpp  
 bppml param=bppml_stat.bpp
 ```
+The bppml control file for each lineage can be found under `bppml_control_files`. The estimates for the stationary model can be found in `/data/res_stat`. The estimates for the non-stationary model can be found in `/data/res_nonstat`.
+
 The model test results are as follows, with non-stationary model being the better fit:
 
 | Clade | Matrix | lnL (stationary) | lnL (non-stationary) | ΔlnL | 2ΔlnL | df | P | π_K/π_R (background) | π_K/π_R (relaxed) |
@@ -72,6 +76,7 @@ Map-NH take in the AA alignment, the species tree, and the non-stationary freque
 ```
 mapnh param=mapnh_sites.bpp
 ```
+This will generate substitution inference per site per branch, then 380 files for each type of AA substitution. The mapnh direct output for each plant lineage is stored in `/data/res_mapnh/`
 
 To extract substitutions from the posterior distribution inferred by Map-NH to generate a plot like Fig, 3. We use the python script 
 
@@ -83,7 +88,18 @@ python3 mapnh2tsv.py \
   --focal   Cymbarieae \
   --out     CpRP.Cymbarieae.sub_counts.tsv
 ```
-apply yhe python script `AA_flux.py` to the ancestral sequence reconstruction from step I above to count the pairwise AA subsitution within each focal clade of Cymbarieae, fast-evolving Silene, 50 kb-inversion Papilionoideae, and Geraniaceae. The positions of each substitution type can be identified by running `AA_flux_position.py`.
+
+This will generate one tsv file that sums up all substitutions for all branches in the focal clade. Those tsv files can be found under `result/*.sub_counts.tsv`
+
+****************************************************
+*This is an abandoned analyses in the initial submission,
+*but removed in the revised version. Archival purpose onlyl.
+*We applied the python script `AA_flux.py` to the ancestral 
+*sequence reconstruction from step I above to count the pairwise 
+*AA subsitution within each focal clade of Cymbarieae, fast-evolving 
+*Silene, 50 kb-inversion Papilionoideae, and Geraniaceae. The positions 
+*of each substitution type can be identified by running `AA_flux_position.py`.
+****************************************************
 
 # III. Codon mutation spectrum
 
