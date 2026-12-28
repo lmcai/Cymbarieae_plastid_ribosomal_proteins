@@ -38,7 +38,7 @@ C->V	ingroup	0.997
 C->W	ingroup	0.007
 C->Y	ingroup	0.998
 D->A	ingroup	2.005
-D->C	ingroup	0.853
+D->C	ingroup	0.852
 D->E	ingroup	4.851
 D->F	ingroup	0.003
 D->G	ingroup	3.527
@@ -51,7 +51,7 @@ D->N	ingroup	11.526
 D->P	ingroup	0.008
 D->Q	ingroup	0.051
 D->R	ingroup	0.922
-D->S	ingroup	0.077
+D->S	ingroup	0.076
 D->T	ingroup	0.037
 D->V	ingroup	0.011
 D->W	ingroup	0.001
@@ -87,7 +87,7 @@ F->L	ingroup	13.755
 F->M	ingroup	0.02
 F->N	ingroup	0.717
 F->P	ingroup	0.009
-F->Q	ingroup	0.003
+F->Q	ingroup	0.002
 F->R	ingroup	0.016
 F->S	ingroup	2.497
 F->T	ingroup	0.046
@@ -106,7 +106,7 @@ G->L	ingroup	1.874
 G->M	ingroup	0.01
 G->N	ingroup	2.461
 G->P	ingroup	0.022
-G->Q	ingroup	0.058
+G->Q	ingroup	0.057
 G->R	ingroup	16.903
 G->S	ingroup	8.793
 G->T	ingroup	0.158
@@ -147,7 +147,7 @@ I->P	ingroup	0.038
 I->Q	ingroup	0.015
 I->R	ingroup	5.154
 I->S	ingroup	3.017
-I->T	ingroup	7.87
+I->T	ingroup	7.871
 I->V	ingroup	21.349
 I->W	ingroup	0.007
 I->Y	ingroup	0.023
@@ -169,7 +169,7 @@ K->S	ingroup	2.954
 K->T	ingroup	7.39
 K->V	ingroup	0.023
 K->W	ingroup	0.011
-K->Y	ingroup	0.211
+K->Y	ingroup	0.212
 L->A	ingroup	0.07
 L->C	ingroup	0.011
 L->D	ingroup	0.345
@@ -179,12 +179,12 @@ L->G	ingroup	0.393
 L->H	ingroup	0.726
 L->I	ingroup	7.698
 L->K	ingroup	1.01
-L->M	ingroup	2.409
+L->M	ingroup	2.408
 L->N	ingroup	0.169
 L->P	ingroup	3.049
 L->Q	ingroup	0.192
 L->R	ingroup	4.455
-L->S	ingroup	0.851
+L->S	ingroup	0.85
 L->T	ingroup	0.364
 L->V	ingroup	14.345
 L->W	ingroup	2.936
@@ -203,8 +203,8 @@ M->N	ingroup	0.927
 M->P	ingroup	0.123
 M->Q	ingroup	0.032
 M->R	ingroup	2.82
-M->S	ingroup	0.777
-M->T	ingroup	2.956
+M->S	ingroup	0.776
+M->T	ingroup	2.955
 M->V	ingroup	1.289
 M->W	ingroup	0.005
 M->Y	ingroup	0.004
@@ -284,7 +284,7 @@ R->V	ingroup	0.046
 R->W	ingroup	3.348
 R->Y	ingroup	0.968
 S->A	ingroup	10.937
-S->C	ingroup	3.127
+S->C	ingroup	3.128
 S->D	ingroup	1.543
 S->E	ingroup	1.25
 S->F	ingroup	5.841
@@ -305,7 +305,7 @@ S->Y	ingroup	0.066
 T->A	ingroup	9.016
 T->C	ingroup	0.018
 T->D	ingroup	0.052
-T->E	ingroup	0.365
+T->E	ingroup	0.366
 T->F	ingroup	0.022
 T->G	ingroup	0.463
 T->H	ingroup	0.059
@@ -317,7 +317,7 @@ T->N	ingroup	4.882
 T->P	ingroup	4.07
 T->Q	ingroup	0.104
 T->R	ingroup	9.739
-T->S	ingroup	8.155
+T->S	ingroup	8.156
 T->V	ingroup	1.894
 T->W	ingroup	0.002
 T->Y	ingroup	0.007
@@ -337,7 +337,7 @@ V->P	ingroup	0.024
 V->Q	ingroup	0.014
 V->R	ingroup	0.625
 V->S	ingroup	0.985
-V->T	ingroup	2.528
+V->T	ingroup	2.527
 V->W	ingroup	0.006
 V->Y	ingroup	0.006
 W->A	ingroup	0.003
@@ -356,7 +356,7 @@ W->P	ingroup	0.001
 W->Q	ingroup	0.539
 W->R	ingroup	2.438
 W->S	ingroup	0.011
-W->T	ingroup	0.002
+W->T	ingroup	0.001
 W->V	ingroup	0.004
 W->Y	ingroup	0.009
 Y->A	ingroup	0.928
@@ -376,5 +376,5 @@ Y->Q	ingroup	0.031
 Y->R	ingroup	0.066
 Y->S	ingroup	6.792
 Y->T	ingroup	0.032
-Y->V	ingroup	0.095
+Y->V	ingroup	0.094
 Y->W	ingroup	0.008
