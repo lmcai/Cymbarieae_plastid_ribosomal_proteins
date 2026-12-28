@@ -81,7 +81,7 @@ This will generate substitution inference per site per branch, then 380 files fo
 To extract substitutions from the posterior distribution inferred by Map-NH to generate a plot like Fig, 3. We use the python script 
 
 ```
-python3 mapnh2tsv.py \
+python3 mapnh_to_tsv.py \
   --counts  res_mapnh/sites/CpRP.Cymbarieae \
   --id-tree CpRP.Cymbarieae.ids.nhx \
   --tree    CpRP.Cymbarieae.labeled.tre \
