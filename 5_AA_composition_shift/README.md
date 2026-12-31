@@ -14,7 +14,7 @@ iqtree3 -s CpRP.AA.fas -asr -te Oro.pt.conc.trimmed.fasta.tre -redo
 
 3. The above IQTREE command should generate a .state file, which can be processed with `AA_composition_summary.R` to filter for sites showing substitution in the focal group and then plotting a AA composition dotplot as output.
 
-# II. Quantify AA transition flux under a non-stationary process
+# II. Quantify AA transition flux under a non-stationary process in Bio++
 
 To quantify the substitution between each AA pairs, we fit maximum likelihood AA frequencies for the foreground and background clades. We need the AA substitution matrix, a non-stationary model for AA frequency, and a tree to do this:
 
@@ -92,6 +92,17 @@ python3 mapnh_to_tsv.py \
 This will generate one tsv file that sums up all substitutions for all branches in the focal clade. Those tsv files can be found under `result/*.sub_counts.tsv`
 
 ```
+
+4. Reconstruct ancestral sequences from non-stationary model using `bppancestor`
+
+The inputs include AA alignment of extant taxa, bppml output parameters and annotated phylogeny. The control file is available in `../bppml_control_files/bppancestor_nonstat.*.bpp`
+
+To run the program, type:
+```
+bppancestor param=bppancestor_nonstat.bpp
+```
+This will output reconstructed ancestral sequences for each node in fasta format. `bppancestor` annoyingly rename all internal nodes with numbers, but the node ID can be retrieved from the newick tree it outputs.
+
 ****************************************************
 *This is an analyses in the initial submission to generate Fig.3,
 *but removed in the revised version. Archival purpose onlyl.
