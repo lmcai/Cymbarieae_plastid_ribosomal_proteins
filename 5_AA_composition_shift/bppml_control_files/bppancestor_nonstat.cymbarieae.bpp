@@ -1,0 +1,25 @@
+# bppancestor (Bio++ 3): marginal ancestral sequence reconstruction under the
+# fitted non-stationary model (same data, tree and parameters as bppml_nonstat.bpp).
+# Run:  bppancestor param=bppancestor_nonstat.bpp
+
+alphabet = Protein
+
+input.data1 = alignment(file=CpRP.Cymbarieae.translated.fasta, format=Fasta, sites_to_use=all, max_gap_allowed=100%, max_unresolved_allowed=100%)
+
+# fitted tree (bppml output; Bio++ 3 appends _1) and fitted parameters
+input.tree1 = user(file=res_nonstat/CpRP.Cymbarieae.nonstat.nhx_1, format=NHX)
+param = res_nonstat/CpRP.Cymbarieae.nonstat.params.bpp
+
+# Most likely state at every internal node (marginal reconstruction)
+output.sequence.file = res_ancestor/CpRP.Cymbarieae.ancestors.fasta
+output.tree.file = res_ancestor/CpRP.Cymbarieae.ancestors.tree
+output.sequence.format = Fasta
+asr.add_extant = yes
+
+# Per-site table: most likely state and posterior probability of each amino acid at each node
+output.sites.file = res_ancestor/CpRP.Cymbarieae.ancestors.sites.tsv
+output.sites.probabilities = yes
+
+# Per-node summary (expected amino-acid composition of each ancestral sequence)
+output.nodes.file = res_ancestor/CpRP.Cymbarieae.ancestors.nodes.tsv
+output.nodes.add_extant = no
